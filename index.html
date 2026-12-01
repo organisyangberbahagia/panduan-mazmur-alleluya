@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Panduan Notasi Mazmur</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6b4590">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Organis YB">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
@@ -245,16 +252,32 @@ body.landing,body.soonpg{padding-bottom:0;background:var(--cream)}
 @media(prefers-reduced-motion:reduce){.art svg.keys,#landing .chip,.marq div{animation:none}}
 @media(max-width:600px){.n{font-size:19px}.l{font-size:16px}.player .pbtn.hide-s{display:none}.top{padding-top:16px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+#instDlg{border:0;border-radius:22px;padding:26px 24px 20px;max-width:420px;width:calc(100% - 32px);box-shadow:0 24px 70px rgba(40,18,64,.4);font:16px/1.5 "DM Sans",sans-serif;color:#2a1340}
+#instDlg::backdrop{background:rgba(30,12,52,.55)}#instDlg .x{position:absolute;right:12px;top:10px;border:0;background:none;font-size:20px;cursor:pointer;color:#6b4590;min-width:44px;min-height:44px}
+#instDlg .ic{width:64px;height:64px;border-radius:16px;display:block}#instDlg h3{margin:12px 0 4px;font:800 22px Manrope,sans-serif}#instDlg .sub{margin:0 0 14px;color:#5d4a73}
+#instDlg ol{margin:6px 0 10px;padding-left:22px}#instDlg li{margin:6px 0}#instDlg b.k{background:#f1e8fb;border-radius:6px;padding:1px 7px;white-space:nowrap}
+#instDlg details{margin-top:8px;color:#5d4a73;font-size:15px}#instDlg summary{cursor:pointer;font-weight:700;color:#6b4590;min-height:32px}#instDlg h4{margin:10px 0 2px;font-size:15px;color:#2a1340}#instNow{margin:0 0 12px}
+#upd{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);z-index:60;background:#2a1340;color:#fff;border-radius:999px;padding:10px 12px 10px 20px;font:600 15px "DM Sans",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3);display:flex;gap:12px;align-items:center;white-space:nowrap}
+#follow{position:fixed;left:50%;bottom:118px;transform:translateX(-50%);z-index:55;border:2px solid #2a1340;border-radius:999px;background:#ffd23f;color:#2a1340;font:800 16px "DM Sans",sans-serif;padding:11px 22px;min-height:46px;box-shadow:0 10px 28px rgba(40,18,64,.35);cursor:pointer}
+#follow[hidden],#upd[hidden],.pill[hidden]{display:none!important}#upd button{border:0;border-radius:999px;background:#ffd23f;color:#2a1340;font:800 15px "DM Sans",sans-serif;padding:8px 16px;cursor:pointer}
 </style>
 </head>
 <body>
+<dialog id="instDlg" aria-labelledby="instT"><form method="dialog"><button class="x" aria-label="Tutup">✕</button></form>
+  <img src="logo.png" alt="" class="ic"><h3 id="instT">Pasang sebagai aplikasi</h3>
+  <p class="sub">Ikon Organis Yang Berbahagia akan muncul di layar HP, tablet, atau laptopmu dan bisa dibuka tanpa browser, bahkan saat offline.</p>
+  <button class="pill sunny" id="instNow" hidden>Pasang sekarang</button>
+  <div id="instSteps"></div>
+  <details><summary>Perangkat lain</summary><div id="instOther"></div></details>
+</dialog>
+<div id="upd" hidden>Ada versi baru panduan. <button id="updGo">Muat ulang</button></div>
 <div id="landing">
   <nav class="lnav"><a class="lb" href="#" data-home><img src="logo.png" alt="" onerror="this.style.display='none'">Organis Yang Berbahagia</a><a class="yt" href="https://www.youtube.com/@OrganisYangBerbahagia" target="_blank" rel="noopener" aria-label="YouTube Organis Yang Berbahagia" title="YouTube Organis Yang Berbahagia"><svg viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#ff0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg></a></nav>
   <section class="lhero"><div class="in">
     <div>
       <h1>Dengar <em>nada</em>nya. Ikuti <em>notasi</em>nya. Ber<em>nyanyi</em>.</h1>
       <p class="lead">Panduan Belajar Notasi untuk Mazmur &amp; Alleluya, Puji Syukur, Madah Bakti, dan lagu-lagu lepas. Setiap angka dan suku kata menyala saat dimainkan, nada dasar dan tempo bisa diatur, chord ikut berpindah.</p>
-      <div class="cta"><button class="pill sunny" id="toMenu">Lihat semua panduan ↓</button></div>
+      <div class="cta"><button class="pill sunny" id="toMenu">Lihat semua panduan ↓</button><button class="pill ghost" id="instApp" type="button">📲 Pasang sebagai aplikasi</button></div>
       <p class="fine">Gratis, langsung di browser. Bisa dibuka di HP maupun laptop.</p>
     </div>
     <div class="feats">
@@ -320,6 +343,7 @@ body.landing,body.soonpg{padding-bottom:0;background:var(--cream)}
 </div></main>
 <footer id="foot">Panduan Belajar Notasi Mazmur &amp; Alleluya · dibuat oleh Organis Yang Berbahagia<br>Notasi diambil dari <a href="https://belajarmazmurtanggapa.blogspot.com">belajarmazmurtanggapa.blogspot.com</a></footer>
 
+<button id="follow" type="button" hidden>↓ Ikuti notasi</button>
 <div class="player"><div class="wrap">
   <button class="play" id="play" aria-label="Putar">▶</button>
   <div class="pinfo"><b id="pNow">Siap</b><span id="pSub" style="font-size:14px;color:#e7dcf2">Refren</span><div class="prog"><div id="pBar"></div></div></div>
@@ -825,7 +849,7 @@ function timeline(song,si,fromId){
     chords:(()=>{const a=chords.filter(c=>c.t<=off+1e-6).pop();return [...(a&&a.t<off-1e-6?[{...a,t:0}]:[]),...chords.filter(c=>c.t>=off-1e-6).map(c=>({...c,t:c.t-off}))]})()}}
 
 /* ---------- audio: render offline, play as normal audio file (works when Web Audio output is muted) ---------- */
-let ctx=null,bus=null,raf=0,playing=false,visAll=[],startAt=0,totalSec=0,segs=[],cache=null,busy=0;
+let ctx=null,bus=null,raf=0,playing=false,visAll=[],startAt=0,totalSec=0,segs=[],cache=null,busy=0,OFF=0,PLAY=null,REMAP=false,liveT=0,liveN=0;
 const AUD=new Audio();AUD.preload='auto';AUD.setAttribute('playsinline','');
 const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAIlYAAESsAAACABAAZGF0YQAAAAA=';
 const SR=22050;
@@ -870,13 +894,14 @@ function loud(buf){const L=buf.length;let ss=0,n=0;for(let i=0;i<L;i++){const x=
   let acc=0,cnt=0;const s=new Float32Array(L);
   for(let k=0;k<L+la;k++){if(k<L){acc+=m[k];cnt++}const i=k-la;if(i-la-1>=0){acc-=m[i-la-1];cnt--}if(i>=0)s[i]=acc/cnt}
   let r=1;for(let i=0;i<L;i++){const tg=s[i];r=tg<r?tg:r+(tg-r)*(1-rl);let x=buf[i]*g*r;buf[i]=x>ceil?ceil:x<-ceil?-ceil:x}}
-async function renderAudio(ops,len){EV=[];ops.forEach(f=>f());const ev=EV;EV=null;
-  const buf=new Float32Array(Math.ceil(SR*(len+1)));
+async function renderAudio(ops,len,from=0){EV=[];ops.forEach(f=>f());let ev=EV;EV=null;
+  if(from>0){ev=ev.filter(e=>e.ty==='d'?e.end>from:e.t+(e.d||.1)+.6>from);ev.forEach(e=>{e.t-=from;if(e.ty==='d')e.end-=from})}
+  const buf=new Float32Array(Math.ceil(SR*(len-from+1)));
   for(let i=0;i<ev.length;i++){synth(buf,ev[i]);if(i%60===59)await new Promise(r=>setTimeout(r,0))}
   loud(buf);
   return URL.createObjectURL(wav(buf))}
 function vol(){AUD.volume=Math.min(1,(S.vol/100)**1.6)}
-function stop(){playing=false;cancelAnimationFrame(raf);try{AUD.pause()}catch(e){}
+function stop(){HOLD=0;$('#follow').hidden=true;playing=false;PLAY=null;liveN++;clearTimeout(liveT);cancelAnimationFrame(raf);try{AUD.pause()}catch(e){}
   document.querySelectorAll('.on,.live').forEach(e=>e.classList.remove('on','live'));$('#play').textContent='▶';$('#play').setAttribute('aria-label','Putar');$('#pBar').style.width='0'}
 function build(seq,fromId){const song=S.songs[cur];const seamless=!song.secs.some(x=>x.ay);const spb=60/S.tempo,inst=S.inst;let T=.15;const ops=[],vis=[],sg=[];
   seq.forEach((si,k)=>{const tl=timeline(song,si,k===0?fromId:null);
@@ -907,20 +932,46 @@ async function play(seq,fromId){stop();const song=S.songs[cur];if(!song)return;c
     try{url=await renderAudio(p.ops,p.len)}catch(e){$('#pSub').textContent='Gagal menyiapkan suara.';$('#play').textContent='▶';return}
     if(my!==busy)return;
     if(cache)URL.revokeObjectURL(cache.url);cache={key,url,vis:p.vis,sg:p.sg,len:p.len}}
-  visAll=cache.vis.map(v=>({...v,el:document.getElementById(v.id),on:false}));segs=cache.sg;totalSec=cache.len;startAt=0;
+  visAll=cache.vis.map(v=>({...v,el:document.getElementById(v.id),on:false}));segs=cache.sg;totalSec=cache.len;startAt=0;OFF=0;PLAY={seq,fromId};
   if(AUD.src!==cache.url){AUD.src=cache.url;AUD.load()}else{try{AUD.currentTime=0}catch(e){}}
   playing=true;$('#play').textContent='■';$('#play').setAttribute('aria-label','Berhenti');$('#pNow').textContent=song.title;$('#pSub').textContent=secName(song.secs[segs[0].si]);
   AUD.play().catch(()=>{stop();$('#pSub').textContent='Suara siap — ketuk ▶ sekali lagi.'});
   const loopSeq=seq;let curSeg=-1;
-  const tick=()=>{if(!playing)return;const now=AUD.currentTime||0;
+  const tick=()=>{if(!playing)return;const now=(AUD.currentTime||0)+OFF;
+    if(REMAP){REMAP=false;curSeg=-1;visAll.forEach(v=>{v.el=document.getElementById(v.id);v.on=false})}
     for(const v of visAll){const on=now>=v.a&&now<v.b;if(on!==v.on&&v.el){v.on=on;v.el.classList.toggle('on',on);
-      if(on&&v.el.tagName!=='I'&&!v.el.classList.contains('chd')){const box=v.el.closest('.sb,.ln')||v.el,r=box.getBoundingClientRect(),sq=document.querySelector('.seq'),top=(sq?Math.max(0,sq.getBoundingClientRect().bottom):0)+10;if(r.top<top||r.bottom>innerHeight-130)scrollTo({top:scrollY+r.top-top-6,behavior:'smooth'})}}}
+      if(on&&!held()&&v.el.tagName!=='I'&&!v.el.classList.contains('chd')){const box=v.el.closest('.sb,.ln')||v.el,r=box.getBoundingClientRect(),sq=document.querySelector('.seq'),top=(sq?Math.max(0,sq.getBoundingClientRect().bottom):0)+10;if(r.top<top||r.bottom>innerHeight-130)scrollTo({top:scrollY+r.top-top-6,behavior:'smooth'})}}}
     const sg=segs.findIndex(s=>now>=s.a-.3&&now<s.b+.3);if(sg!==curSeg&&sg>=0){curSeg=sg;document.querySelectorAll('.sec.live').forEach(e=>e.classList.remove('live'));
       const el=$('#sec'+segs[sg].si);el?.classList.add('live');$('#pSub').textContent=secName(song.secs[segs[sg].si])+(segs.length>1?` · ${sg+1}/${segs.length}`:'')}
-    $('#pBar').style.width=Math.min(100,now/totalSec*100)+'%';
+    $('#pBar').style.width=Math.min(100,now/totalSec*100)+'%';$('#follow').hidden=!held();
     if(AUD.ended||now>totalSec){if(S.loop&&!fromId){play(loopSeq)}else stop();return}
     raf=requestAnimationFrame(tick)};
   tick()}
+/* realtime: when a setting changes during playback, re-render from the current spot and continue there */
+function live(){if(!playing||!PLAY)return;clearTimeout(liveT);liveT=setTimeout(doLive,220)}
+async function doLive(){if(!playing||!PLAY)return;const my=++liveN;const oldSegs=segs;const p=build(PLAY.seq,PLAY.fromId);
+  const map=t=>{for(let k=0;k<oldSegs.length;k++){const o=oldSegs[k],n=p.sg[k];if(!n)break;
+      if(t<o.a){if(k===0)return Math.min(t,n.a);const po=oldSegs[k-1],pn=p.sg[k-1];return Math.min(n.a,pn.b+(t-po.b))}
+      if(t<o.b)return n.a+(t-o.a)/Math.max(1e-6,o.b-o.a)*(n.b-n.a)}
+    const o=oldSegs[oldSegs.length-1],n=p.sg[p.sg.length-1];return n.b+(t-o.b)};
+  const from=Math.max(0,map((AUD.currentTime||0)+OFF)-.05);let url;
+  try{url=await renderAudio(p.ops,p.len,from)}catch(e){return}
+  if(my!==liveN||!playing){URL.revokeObjectURL(url);return}
+  const seek=Math.max(0,map((AUD.currentTime||0)+OFF)-from);
+  if(cache)URL.revokeObjectURL(cache.url);cache={key:'live',url,vis:p.vis,sg:p.sg,len:p.len};
+  document.querySelectorAll('#score .on').forEach(e=>e.classList.remove('on'));
+  visAll=p.vis.map(v=>({...v,el:null,on:false}));segs=p.sg;totalSec=p.len;OFF=from;REMAP=true;
+  const go=()=>{try{AUD.currentTime=seek}catch(e){}AUD.play().catch(()=>{})};
+  AUD.addEventListener('loadedmetadata',go,{once:true});AUD.src=url;AUD.load()}
+/* autoscroll pauses while the user scrolls or adjusts settings, resumes after a quiet moment or via "Ikuti notasi" */
+let HOLD=0;const held=()=>playing&&Date.now()-HOLD<10000;
+function hold(){if(playing)HOLD=Date.now()}
+addEventListener('wheel',hold,{passive:true});addEventListener('touchmove',hold,{passive:true});
+addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(e.key)&&!/INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName))hold()});
+addEventListener('pointerdown',e=>{if(e.target===document.documentElement||e.target.closest('.ctl,#vvCtl,#tabs,#chips'))hold()},true);
+['input','change','focusin'].forEach(t=>addEventListener(t,e=>{if(e.target.closest&&e.target.closest('.ctl,#vvCtl'))hold()},true));
+$('#follow').onclick=()=>{HOLD=0;$('#follow').hidden=true;const el=[...document.querySelectorAll('#score .on')].find(e=>e.tagName!=='I'&&!e.classList.contains('chd'))||document.querySelector('#score .on');
+  if(el){const box=el.closest('.sb,.ln')||el,r=box.getBoundingClientRect(),sq=document.querySelector('.seq'),top=(sq?Math.max(0,sq.getBoundingClientRect().bottom):0)+10;scrollTo({top:scrollY+r.top-top-6,behavior:'smooth'})}};
 let cueUrl=null;
 async function cue(){stop();const song=S.songs[cur];if(!song)return;vol();unlock();
   const p=plans()[plan];const si=p?p.seq[0]:0;const tl=timeline(song,si);const first=tl.notes[0];const inst=S.inst;const ops=[];
@@ -945,18 +996,18 @@ $('#score').onclick=e=>{const ps=e.target.closest('[data-ps]');if(ps){const si=+
   const j=e.target.closest('[data-j]');const sec=e.target.closest('.sec');if(j&&sec)play([+sec.dataset.s],j.dataset.j)};
 $('#play').onclick=()=>{if(playing)stop();else{const p=plans()[plan];if(p)play(p.seq)}};
 $('#cue').onclick=cue;
-$('#kUp').onclick=()=>{S.trans=Math.min(7,S.trans+1);store.set('trans',S.trans);if(playing)stop();render()};
-$('#kDn').onclick=()=>{S.trans=Math.max(-7,S.trans-1);store.set('trans',S.trans);if(playing)stop();render()};
-$('#mode').value=S.mode;$('#mode').onchange=e=>{S.mode=e.target.value;store.set('mode',S.mode)};
-$('#chvol').value=S.chvol;$('#chvolV').textContent=S.chvol+'%';$('#chvol').oninput=e=>{S.chvol=+e.target.value;$('#chvolV').textContent=S.chvol+'%';store.set('chvol2',S.chvol)};
-$('#tempo').oninput=e=>{setTempo(e.target.value);if(S.songs[cur])S.songs[cur].tempo=S.tempo};
-$('#laju').oninput=e=>{S.laju=+e.target.value;$('#lajuV').textContent=S.laju+'%';store.set('laju',S.laju)};
-$('#inst').onchange=e=>{S.inst=e.target.value;store.set('inst',S.inst)};
-$('#oct').onchange=e=>{S.oct=+e.target.value;store.set('oct',S.oct)};
+$('#kUp').onclick=()=>{S.trans=Math.min(7,S.trans+1);store.set('trans',S.trans);render();REMAP=true;live()};
+$('#kDn').onclick=()=>{S.trans=Math.max(-7,S.trans-1);store.set('trans',S.trans);render();REMAP=true;live()};
+$('#mode').value=S.mode;$('#mode').onchange=e=>{S.mode=e.target.value;store.set('mode',S.mode);live()};
+$('#chvol').value=S.chvol;$('#chvolV').textContent=S.chvol+'%';$('#chvol').oninput=e=>{S.chvol=+e.target.value;$('#chvolV').textContent=S.chvol+'%';store.set('chvol2',S.chvol);live()};
+$('#tempo').oninput=e=>{setTempo(e.target.value);if(S.songs[cur])S.songs[cur].tempo=S.tempo;live()};
+$('#laju').oninput=e=>{S.laju=+e.target.value;$('#lajuV').textContent=S.laju+'%';store.set('laju',S.laju);live()};
+$('#inst').onchange=e=>{S.inst=e.target.value;store.set('inst',S.inst);live()};
+$('#oct').onchange=e=>{S.oct=+e.target.value;store.set('oct',S.oct);live()};
 $('#vol').oninput=e=>{S.vol=+e.target.value;store.set('vol3',S.vol);vol()};
-['metro','cin','loop'].forEach(k=>{const el=$('#'+k);el.checked=S[k];el.onchange=()=>{S[k]=el.checked;if(k!=='loop')store.set(k,S[k])}});
-document.querySelectorAll('[data-vv]').forEach(el=>{const v=el.dataset.vv;el.checked=S.vv[v].on;el.onchange=()=>{S.vv[v].on=el.checked;store.set('vv',S.vv);updOff()}});
-document.querySelectorAll('[data-vr]').forEach(el=>{const v=el.dataset.vr;el.value=S.vv[v].vol;el.oninput=()=>{S.vv[v].vol=+el.value;store.set('vv',S.vv);updOff()}});
+['metro','cin','loop'].forEach(k=>{const el=$('#'+k);el.checked=S[k];el.onchange=()=>{S[k]=el.checked;if(k!=='loop')store.set(k,S[k]);if(k==='metro')live()}});
+document.querySelectorAll('[data-vv]').forEach(el=>{const v=el.dataset.vv;el.checked=S.vv[v].on;el.onchange=()=>{S.vv[v].on=el.checked;store.set('vv',S.vv);updOff();live()}});
+document.querySelectorAll('[data-vr]').forEach(el=>{const v=el.dataset.vr;el.value=S.vv[v].vol;el.oninput=()=>{S.vv[v].vol=+el.value;store.set('vv',S.vv);updOff();live()}});
 function updOff(){$('#score').dataset.off=['S','A','T','B'].filter(v=>!S.vv[v].on||!S.vv[v].vol).join(' ')}updOff();
 $('#laju').value=S.laju;$('#lajuV').textContent=S.laju+'%';$('#inst').value=S.inst;$('#oct').value=S.oct;$('#vol').value=S.vol;
 document.addEventListener('keydown',e=>{if(e.code==='Space'&&!/INPUT|TEXTAREA|SELECT|BUTTON/.test(e.target.tagName)){e.preventDefault();$('#play').click()}});
@@ -1050,6 +1101,34 @@ document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g
 $('#toMenu').onclick=()=>$('#menu').scrollIntoView({behavior:'smooth'});
 {const n=LIB.filter(e=>e.src).length;$('#tag-mazmur').textContent=n+' tanggal · Tahun B';const t=$('#tag-lagu-lepas');t.textContent=LL.length+' lagu';t.classList.remove('soon');if(PS.length){const u=$('#tag-puji-syukur');u.textContent=PS.length+' lagu';u.classList.remove('soon')}}
 addEventListener('hashchange',route);
+/* ---------- aplikasi (PWA): pasang di HP/tablet/laptop + update otomatis ---------- */
+{const APP_URL='https://organisyangberbahagia.github.io/panduan-mazmur-alleluya/';
+ const onGH=/github\.io$/.test(location.hostname),inFrame=(()=>{try{return window.top!==window.self}catch(e){return true}})();
+ const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ let bip=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;$('#instNow').hidden=false});
+ addEventListener('appinstalled',()=>{bip=null;try{$('#instDlg').close()}catch(e){}});
+ if(standalone)$('#instApp').hidden=true;
+ const ua=navigator.userAgent,iOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),
+   android=/Android/.test(ua),macSafari=!iOS&&/Macintosh/.test(ua)&&/Safari/.test(ua)&&!/Chrome|Chromium|Edg/.test(ua);
+ const G={ios:['iPhone / iPad',`<ol><li>Buka halaman ini di <b>Safari</b>.</li><li>Ketuk tombol <b class="k">Bagikan ⬆︎</b> di bawah layar.</li><li>Pilih <b class="k">Tambah ke Layar Utama</b>, lalu <b class="k">Tambah</b>.</li></ol>`],
+   android:['Android',`<ol><li>Buka halaman ini di <b>Chrome</b>.</li><li>Ketuk menu <b class="k">⋮</b> di kanan atas.</li><li>Pilih <b class="k">Instal aplikasi</b> atau <b class="k">Tambahkan ke layar utama</b>.</li></ol>`],
+   mac:['Mac (Safari)',`<ol><li>Buka menu <b class="k">File</b> di Safari.</li><li>Pilih <b class="k">Tambahkan ke Dock</b>.</li></ol>`],
+   pc:['Laptop (Chrome / Edge)',`<ol><li>Klik ikon <b class="k">Instal ⊕</b> di ujung kanan bilah alamat,</li><li>atau buka menu <b class="k">⋮</b> lalu pilih <b class="k">Instal</b>.</li></ol>`]};
+ const mine=iOS?'ios':android?'android':macSafari?'mac':'pc';
+ function showDlg(){$('#instSteps').innerHTML=G[mine][1];$('#instOther').innerHTML=Object.keys(G).filter(k=>k!==mine).map(k=>`<h4>${G[k][0]}</h4>${G[k][1]}`).join('');
+   $('#instNow').hidden=!bip;const d=$('#instDlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
+ $('#instApp').onclick=()=>{if(!onGH||inFrame){window.open(APP_URL+'?pasang=1','_blank','noopener');return}showDlg()};
+ $('#instNow').onclick=async()=>{if(!bip)return;bip.prompt();try{await bip.userChoice}catch(e){}bip=null;$('#instNow').hidden=true;try{$('#instDlg').close()}catch(e){}};
+ $('#instDlg').addEventListener('click',e=>{if(e.target===$('#instDlg'))$('#instDlg').close()});
+ if(onGH&&!inFrame&&/[?&]pasang=1/.test(location.search)&&!standalone)setTimeout(showDlg,600);
+ if(onGH&&'serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+ /* cek versi baru saat app dibuka kembali dari latar belakang */
+ if(onGH){const tag=async()=>{try{const r=await fetch('./',{method:'HEAD',cache:'no-store'});return r.headers.get('etag')||r.headers.get('last-modified')}catch(e){return null}};
+   let base=null,last=Date.now();tag().then(t=>base=t);
+   document.addEventListener('visibilitychange',async()=>{if(document.visibilityState!=='visible'||Date.now()-last<60000)return;last=Date.now();
+     const t=await tag();if(base&&t&&t!==base&&!playing)$('#upd').hidden=false});
+   $('#updGo').onclick=()=>location.reload()}}
+
 renderDates();route();
 }
 </script>
