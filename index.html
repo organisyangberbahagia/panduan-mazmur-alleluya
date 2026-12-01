@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Organis YB">
+<meta name="apple-mobile-web-app-title" content="Organis Yang Berbahagia">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1124,26 +1124,26 @@ addEventListener('hashchange',route);
  const ua=navigator.userAgent,iOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),
    android=/Android/.test(ua),macSafari=!iOS&&/Macintosh/.test(ua)&&/Safari/.test(ua)&&!/Chrome|Chromium|Edg/.test(ua);
  const SH='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M6 11H5v10h14V11h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
- const HOME='<div class="mk ihome"><img src="logo.png" alt=""><small>Organis YB</small></div>';
+ const HOME='<div class="mk ihome"><img src="logo.png" alt=""><small>Organis Yang Berbahagia</small></div>';
  const G={
   android:{n:'HP Android (Chrome)',s:[
    ['Ketuk tombol <b>titik tiga ⋮</b> di pojok <b>kanan atas</b> Chrome.','<div class="mk ibar"><span class="url">organisyangberbahagia.github.io</span><span class="hl kd">⋮</span></div>'],
    ['Pilih <b>Instal aplikasi</b>.<br><span class="note">Kalau tidak ada, pilih <b>Tambahkan ke layar utama</b>.</span>','<div class="mk imenu"><div>Tab baru</div><div>Histori</div><div class="hl">⊕ Instal aplikasi</div><div>Setelan</div></div>'],
-   ['Ketuk <b>Instal</b> untuk menyetujui.','<div class="mk idlg"><b>Instal aplikasi?</b><span>Organis YB</span><div class="btns"><span>Batal</span><span class="hl">Instal</span></div></div>'],
-   ['Selesai! Ikon <b>Organis YB</b> muncul di layar HP. Ketuk ikon itu kapan saja untuk membuka panduan.',HOME]]},
+   ['Ketuk <b>Instal</b> untuk menyetujui.','<div class="mk idlg"><b>Instal aplikasi?</b><span>Organis Yang Berbahagia</span><div class="btns"><span>Batal</span><span class="hl">Instal</span></div></div>'],
+   ['Selesai! Ikon <b>Organis Yang Berbahagia</b> muncul di layar HP. Ketuk ikon itu kapan saja untuk membuka panduan.',HOME]]},
   ios:{n:'iPhone / iPad (Safari)',s:[
    [`Ketuk tombol <b>Bagikan</b> (kotak dengan panah ke atas) di bawah layar Safari.<br><span class="note">Kalau tidak terlihat, ketuk <b>⋯</b> dulu.</span>`,`<div class="mk ibar iios"><span>‹</span><span>›</span><span class="hl">${SH}</span><span>□</span><span>⧉</span></div>`],
    ['Geser daftar ke bawah, lalu ketuk <b>Tambah ke Layar Utama</b>.','<div class="mk imenu"><div>Salin</div><div>Tambah ke Daftar Bacaan</div><div class="hl">Tambah ke Layar Utama ⊞</div></div>'],
    ['Ketuk <b>Tambah</b> di pojok kanan atas.','<div class="mk idlg irow"><span>Batal</span><b>Layar Utama</b><span class="hl">Tambah</span></div>'],
-   ['Selesai! Ikon <b>Organis YB</b> muncul di layar utama iPhone/iPad.',HOME]]},
+   ['Selesai! Ikon <b>Organis Yang Berbahagia</b> muncul di layar utama iPhone/iPad.',HOME]]},
   mac:{n:'Mac (Safari)',s:[
    ['Di Safari, klik menu <b>File</b> di bagian paling atas layar.','<div class="mk ibar"><span>Safari</span><span class="hl">File</span><span>Edit</span><span>Lihat</span></div>'],
    ['Pilih <b>Tambahkan ke Dock</b>, lalu klik <b>Tambah</b>.','<div class="mk imenu"><div>Jendela Baru</div><div class="hl">Tambahkan ke Dock…</div><div>Bagikan</div></div>'],
-   ['Selesai! Ikon <b>Organis YB</b> ada di Dock.',HOME]]},
+   ['Selesai! Ikon <b>Organis Yang Berbahagia</b> ada di Dock.',HOME]]},
   pc:{n:'Laptop (Chrome / Edge)',s:[
    ['Klik ikon <b>Instal</b> (gambar layar dengan panah) di ujung <b>kanan</b> bilah alamat.<br><span class="note">Atau buka menu <b>⋮</b> lalu pilih <b>Instal</b>.</span>','<div class="mk ibar"><span class="url">organisyangberbahagia.github.io</span><span class="hl kd">⊕</span><span>⋮</span></div>'],
-   ['Klik <b>Instal</b> untuk menyetujui.','<div class="mk idlg"><b>Instal aplikasi?</b><span>Organis YB</span><div class="btns"><span>Batal</span><span class="hl">Instal</span></div></div>'],
-   ['Selesai! Organis YB terbuka di jendela sendiri dan ada di daftar aplikasi.',HOME]]}};
+   ['Klik <b>Instal</b> untuk menyetujui.','<div class="mk idlg"><b>Instal aplikasi?</b><span>Organis Yang Berbahagia</span><div class="btns"><span>Batal</span><span class="hl">Instal</span></div></div>'],
+   ['Selesai! Organis Yang Berbahagia terbuka di jendela sendiri dan ada di daftar aplikasi.',HOME]]}};
  const stepsHTML=k=>`<ol class="st">${G[k].s.map(([t,m],i)=>`<li><span class="no">${i+1}</span><div class="tx">${t}${m}</div></li>`).join('')}</ol>`;
  const mine=iOS?'ios':android?'android':macSafari?'mac':'pc';
  function showDlg(){$('#instFor').textContent='Untuk '+G[mine].n;$('#instSteps').innerHTML=stepsHTML(mine);$('#instOther').innerHTML=Object.keys(G).filter(k=>k!==mine).map(k=>`<h4>${G[k].n}</h4>${stepsHTML(k)}`).join('');
