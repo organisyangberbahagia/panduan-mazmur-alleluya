@@ -6,6 +6,7 @@
 <title>Panduan Notasi Mazmur</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#6b4590">
+<meta name="color-scheme" content="light only">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -252,11 +253,22 @@ body.landing,body.soonpg{padding-bottom:0;background:var(--cream)}
 @media(prefers-reduced-motion:reduce){.art svg.keys,#landing .chip,.marq div{animation:none}}
 @media(max-width:600px){.n{font-size:19px}.l{font-size:16px}.player .pbtn.hide-s{display:none}.top{padding-top:16px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-#instDlg{border:0;border-radius:22px;padding:26px 24px 20px;max-width:420px;width:calc(100% - 32px);box-shadow:0 24px 70px rgba(40,18,64,.4);font:16px/1.5 "DM Sans",sans-serif;color:#2a1340}
-#instDlg::backdrop{background:rgba(30,12,52,.55)}#instDlg .x{position:absolute;right:12px;top:10px;border:0;background:none;font-size:20px;cursor:pointer;color:#6b4590;min-width:44px;min-height:44px}
-#instDlg .ic{width:64px;height:64px;border-radius:16px;display:block}#instDlg h3{margin:12px 0 4px;font:800 22px Manrope,sans-serif}#instDlg .sub{margin:0 0 14px;color:#5d4a73}
-#instDlg ol{margin:6px 0 10px;padding-left:22px}#instDlg li{margin:6px 0}#instDlg b.k{background:#f1e8fb;border-radius:6px;padding:1px 7px;white-space:nowrap}
-#instDlg details{margin-top:8px;color:#5d4a73;font-size:15px}#instDlg summary{cursor:pointer;font-weight:700;color:#6b4590;min-height:32px}#instDlg h4{margin:10px 0 2px;font-size:15px;color:#2a1340}#instNow{margin:0 0 12px}
+#instDlg{border:0;border-radius:24px;padding:26px 22px 22px;max-width:480px;width:calc(100% - 24px);max-height:calc(100vh - 32px);overflow:auto;box-shadow:0 24px 70px rgba(40,18,64,.4);font:19px/1.5 "DM Sans",sans-serif;color:#2a1340;background:#fff;color-scheme:light}
+#instDlg::backdrop{background:rgba(30,12,52,.6)}#instDlg .x{position:absolute;right:10px;top:8px;border:0;background:none;font-size:26px;cursor:pointer;color:#6b4590;min-width:48px;min-height:48px}
+#instDlg .ic{width:72px;height:72px;border-radius:18px;display:block}#instDlg h3{margin:12px 0 6px;font:800 28px/1.15 Manrope,sans-serif;color:#2a1340}#instDlg .sub{margin:0 0 14px;color:#4a3a5e;font-size:18px}
+#instDlg .fast{background:#fff6d6;border:2px solid #ffd23f;border-radius:16px;padding:14px;margin:0 0 16px;font-size:18px}#instDlg .fast[hidden]{display:none}#instDlg .fast .pill{display:flex;width:100%;justify-content:center;margin-top:10px;font-size:19px;min-height:54px}
+#instDlg .for{margin:6px 0 4px;font:800 15px "DM Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b4590}
+#instDlg ol.st{list-style:none;margin:0;padding:0}#instDlg ol.st li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #eee4f7}#instDlg ol.st li:last-child{border-bottom:0}
+#instDlg .no{flex:none;width:40px;height:40px;border-radius:50%;background:#6b4590;color:#fff;display:grid;place-items:center;font:800 20px Manrope,sans-serif}
+#instDlg .tx{flex:1;min-width:0}#instDlg .tx b{color:#2a1340}#instDlg .note{display:inline-block;margin-top:4px;font-size:16px;color:#5d4a73}
+#instDlg .mk{margin-top:10px;background:#f3f0f7;border:1px solid #ddd3ea;border-radius:12px;padding:8px 10px;font-size:15px;color:#4a3a5e;line-height:1.3}
+#instDlg .mk .hl{background:#ffd23f;color:#2a1340;font-weight:800;border-radius:8px;box-shadow:0 0 0 3px #e436d0;padding:2px 8px}
+#instDlg .mk.ibar{display:flex;align-items:center;gap:12px;white-space:nowrap;overflow:hidden}#instDlg .mk.ibar .url{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;background:#fff;border-radius:999px;padding:4px 10px;color:#8a7a9e}
+#instDlg .mk.ibar>span{flex:none}#instDlg .mk.ibar>.url{flex:1}#instDlg .mk.ibar .kd{font-size:20px;padding:0 12px;line-height:1.2}#instDlg .mk.iios{justify-content:space-around;font-size:20px}#instDlg .mk.iios .hl{display:inline-grid;place-items:center}
+#instDlg .mk.imenu{padding:4px 0}#instDlg .mk.imenu div{padding:7px 12px}#instDlg .mk.imenu .hl{margin:2px 8px;border-radius:8px}
+#instDlg .mk.idlg{display:flex;flex-direction:column;gap:2px}#instDlg .mk.idlg .btns{display:flex;justify-content:flex-end;gap:16px;margin-top:6px}#instDlg .mk.idlg.irow{flex-direction:row;justify-content:space-between;align-items:center}
+#instDlg .mk.ihome{display:flex;width:max-content;flex-direction:column;align-items:center;gap:4px;background:linear-gradient(160deg,#4b2a78,#8a5bb8);border:0;padding:12px 18px}#instDlg .mk.ihome img{width:52px;height:52px;border-radius:14px;background:#6b4590;padding:4px}#instDlg .mk.ihome small{color:#fff;font-weight:700;font-size:13px}
+#instDlg details{margin-top:14px;font-size:18px}#instDlg summary{cursor:pointer;font-weight:800;color:#6b4590;min-height:44px;display:flex;align-items:center}#instDlg h4{margin:16px 0 0;font:800 18px Manrope,sans-serif;color:#2a1340}
 #upd{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);z-index:60;background:#2a1340;color:#fff;border-radius:999px;padding:10px 12px 10px 20px;font:600 15px "DM Sans",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3);display:flex;gap:12px;align-items:center;white-space:nowrap}
 #follow{position:fixed;left:50%;bottom:118px;transform:translateX(-50%);z-index:55;border:2px solid #2a1340;border-radius:999px;background:#ffd23f;color:#2a1340;font:800 16px "DM Sans",sans-serif;padding:11px 22px;min-height:46px;box-shadow:0 10px 28px rgba(40,18,64,.35);cursor:pointer}
 #follow[hidden],#upd[hidden],.pill[hidden]{display:none!important}#upd button{border:0;border-radius:999px;background:#ffd23f;color:#2a1340;font:800 15px "DM Sans",sans-serif;padding:8px 16px;cursor:pointer}
@@ -266,9 +278,10 @@ body.landing,body.soonpg{padding-bottom:0;background:var(--cream)}
 <dialog id="instDlg" aria-labelledby="instT"><form method="dialog"><button class="x" aria-label="Tutup">✕</button></form>
   <img src="logo.png" alt="" class="ic"><h3 id="instT">Pasang sebagai aplikasi</h3>
   <p class="sub">Ikon Organis Yang Berbahagia akan muncul di layar HP, tablet, atau laptopmu dan bisa dibuka tanpa browser, bahkan saat offline.</p>
-  <button class="pill sunny" id="instNow" hidden>Pasang sekarang</button>
+  <div id="instFast" class="fast"><b>Cara tercepat:</b> ketuk tombol ini, lalu pilih <b>Instal</b>.<button class="pill sunny" id="instNow">📲 Pasang sekarang</button></div>
+  <p class="for" id="instFor"></p>
   <div id="instSteps"></div>
-  <details><summary>Perangkat lain</summary><div id="instOther"></div></details>
+  <details><summary>Petunjuk untuk perangkat lain</summary><div id="instOther"></div></details>
 </dialog>
 <div id="upd" hidden>Ada versi baru panduan. <button id="updGo">Muat ulang</button></div>
 <div id="landing">
@@ -1105,20 +1118,38 @@ addEventListener('hashchange',route);
 {const APP_URL='https://organisyangberbahagia.github.io/panduan-mazmur-alleluya/';
  const onGH=/github\.io$/.test(location.hostname),inFrame=(()=>{try{return window.top!==window.self}catch(e){return true}})();
  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
- let bip=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;$('#instNow').hidden=false});
+ let bip=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;$('#instFast').hidden=false});
  addEventListener('appinstalled',()=>{bip=null;try{$('#instDlg').close()}catch(e){}});
  if(standalone)$('#instApp').hidden=true;
  const ua=navigator.userAgent,iOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),
    android=/Android/.test(ua),macSafari=!iOS&&/Macintosh/.test(ua)&&/Safari/.test(ua)&&!/Chrome|Chromium|Edg/.test(ua);
- const G={ios:['iPhone / iPad',`<ol><li>Buka halaman ini di <b>Safari</b>.</li><li>Ketuk tombol <b class="k">Bagikan ⬆︎</b> di bawah layar.</li><li>Pilih <b class="k">Tambah ke Layar Utama</b>, lalu <b class="k">Tambah</b>.</li></ol>`],
-   android:['Android',`<ol><li>Buka halaman ini di <b>Chrome</b>.</li><li>Ketuk menu <b class="k">⋮</b> di kanan atas.</li><li>Pilih <b class="k">Instal aplikasi</b> atau <b class="k">Tambahkan ke layar utama</b>.</li></ol>`],
-   mac:['Mac (Safari)',`<ol><li>Buka menu <b class="k">File</b> di Safari.</li><li>Pilih <b class="k">Tambahkan ke Dock</b>.</li></ol>`],
-   pc:['Laptop (Chrome / Edge)',`<ol><li>Klik ikon <b class="k">Instal ⊕</b> di ujung kanan bilah alamat,</li><li>atau buka menu <b class="k">⋮</b> lalu pilih <b class="k">Instal</b>.</li></ol>`]};
+ const SH='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M6 11H5v10h14V11h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ const HOME='<div class="mk ihome"><img src="logo.png" alt=""><small>Organis YB</small></div>';
+ const G={
+  android:{n:'HP Android (Chrome)',s:[
+   ['Ketuk tombol <b>titik tiga ⋮</b> di pojok <b>kanan atas</b> Chrome.','<div class="mk ibar"><span class="url">organisyangberbahagia.github.io</span><span class="hl kd">⋮</span></div>'],
+   ['Pilih <b>Instal aplikasi</b>.<br><span class="note">Kalau tidak ada, pilih <b>Tambahkan ke layar utama</b>.</span>','<div class="mk imenu"><div>Tab baru</div><div>Histori</div><div class="hl">⊕ Instal aplikasi</div><div>Setelan</div></div>'],
+   ['Ketuk <b>Instal</b> untuk menyetujui.','<div class="mk idlg"><b>Instal aplikasi?</b><span>Organis YB</span><div class="btns"><span>Batal</span><span class="hl">Instal</span></div></div>'],
+   ['Selesai! Ikon <b>Organis YB</b> muncul di layar HP. Ketuk ikon itu kapan saja untuk membuka panduan.',HOME]]},
+  ios:{n:'iPhone / iPad (Safari)',s:[
+   [`Ketuk tombol <b>Bagikan</b> (kotak dengan panah ke atas) di bawah layar Safari.<br><span class="note">Kalau tidak terlihat, ketuk <b>⋯</b> dulu.</span>`,`<div class="mk ibar iios"><span>‹</span><span>›</span><span class="hl">${SH}</span><span>□</span><span>⧉</span></div>`],
+   ['Geser daftar ke bawah, lalu ketuk <b>Tambah ke Layar Utama</b>.','<div class="mk imenu"><div>Salin</div><div>Tambah ke Daftar Bacaan</div><div class="hl">Tambah ke Layar Utama ⊞</div></div>'],
+   ['Ketuk <b>Tambah</b> di pojok kanan atas.','<div class="mk idlg irow"><span>Batal</span><b>Layar Utama</b><span class="hl">Tambah</span></div>'],
+   ['Selesai! Ikon <b>Organis YB</b> muncul di layar utama iPhone/iPad.',HOME]]},
+  mac:{n:'Mac (Safari)',s:[
+   ['Di Safari, klik menu <b>File</b> di bagian paling atas layar.','<div class="mk ibar"><span>Safari</span><span class="hl">File</span><span>Edit</span><span>Lihat</span></div>'],
+   ['Pilih <b>Tambahkan ke Dock</b>, lalu klik <b>Tambah</b>.','<div class="mk imenu"><div>Jendela Baru</div><div class="hl">Tambahkan ke Dock…</div><div>Bagikan</div></div>'],
+   ['Selesai! Ikon <b>Organis YB</b> ada di Dock.',HOME]]},
+  pc:{n:'Laptop (Chrome / Edge)',s:[
+   ['Klik ikon <b>Instal</b> (gambar layar dengan panah) di ujung <b>kanan</b> bilah alamat.<br><span class="note">Atau buka menu <b>⋮</b> lalu pilih <b>Instal</b>.</span>','<div class="mk ibar"><span class="url">organisyangberbahagia.github.io</span><span class="hl kd">⊕</span><span>⋮</span></div>'],
+   ['Klik <b>Instal</b> untuk menyetujui.','<div class="mk idlg"><b>Instal aplikasi?</b><span>Organis YB</span><div class="btns"><span>Batal</span><span class="hl">Instal</span></div></div>'],
+   ['Selesai! Organis YB terbuka di jendela sendiri dan ada di daftar aplikasi.',HOME]]}};
+ const stepsHTML=k=>`<ol class="st">${G[k].s.map(([t,m],i)=>`<li><span class="no">${i+1}</span><div class="tx">${t}${m}</div></li>`).join('')}</ol>`;
  const mine=iOS?'ios':android?'android':macSafari?'mac':'pc';
- function showDlg(){$('#instSteps').innerHTML=G[mine][1];$('#instOther').innerHTML=Object.keys(G).filter(k=>k!==mine).map(k=>`<h4>${G[k][0]}</h4>${G[k][1]}`).join('');
-   $('#instNow').hidden=!bip;const d=$('#instDlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
+ function showDlg(){$('#instFor').textContent='Untuk '+G[mine].n;$('#instSteps').innerHTML=stepsHTML(mine);$('#instOther').innerHTML=Object.keys(G).filter(k=>k!==mine).map(k=>`<h4>${G[k].n}</h4>${stepsHTML(k)}`).join('');
+   $('#instFast').hidden=!bip;const d=$('#instDlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
  $('#instApp').onclick=()=>{if(!onGH||inFrame){window.open(APP_URL+'?pasang=1','_blank','noopener');return}showDlg()};
- $('#instNow').onclick=async()=>{if(!bip)return;bip.prompt();try{await bip.userChoice}catch(e){}bip=null;$('#instNow').hidden=true;try{$('#instDlg').close()}catch(e){}};
+ $('#instNow').onclick=async()=>{if(!bip)return;bip.prompt();try{await bip.userChoice}catch(e){}bip=null;$('#instFast').hidden=true;try{$('#instDlg').close()}catch(e){}};
  $('#instDlg').addEventListener('click',e=>{if(e.target===$('#instDlg'))$('#instDlg').close()});
  if(onGH&&!inFrame&&/[?&]pasang=1/.test(location.search)&&!standalone)setTimeout(showDlg,600);
  if(onGH&&'serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
