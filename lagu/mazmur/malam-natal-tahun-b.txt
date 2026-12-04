@@ -1,0 +1,36 @@
+== Mazmur Tanggapan · Refren 006
+do = d, 4/4
+tempo = 72
+[refren]
+[G]5_{Ha-} 5_{ri} | [C]5_{i-} 5_{ni} ._ 5_{t’lah} [F]6_{la-} 7_{hir} 1>_{ba-} 6_{gi} | [C]5_{ki-} 3_{ta} ._ 1_{se-} [F]6_{o-} 6_{rang} 1>:1/3{Ju-} 7:1/3{ru-} 6:1/3{se-} | [C]5{la-} 3{mat} [Am]._ 1_{ya-}
+2_{i-} 3_{tu} | [F](4_ 5_){Kris-} [G](6_ 7_){tus} | [C]1>{Tu-} 1>{han.} . ||
+[ayat 1]
+1_{Nya-} 3_{nyi-} 4_{kan-} [C]5...{lah lagu baru bagi} [F]6{Tu-} [G]5{han,} '
+6_{me-} 7_{nya-} 1>_{nyi-} [C]5...{lah bagi Tuhan, hai se-} 3_{lu-} 4_{ruh} [G]5{bu-} 5{mi!} |
+1_{Me-} 3_{nya-} 4_{nyi-} [C]5...{lah bagi} [F]6{Tu-} [G]5{han,} '
+[Dm]6_{pu-} 6_{ji-} 4_{lah} 3_{na-} [G]2{ma-} [C]1{Nya.} ||
+[ayat 2]
+1_{Ka-} 3_{bar-} 4_{kan-} [C]5...{lah dari hari ke} [F]6{ha-} [G]5{ri} '
+6_{ke-} 6_{se-} 7_{la-} 1>_{ma-} [C]5...{tan yang datang dari} 3_{pa-} 4_{da-} [G]5{Nya.} |
+1_{Ce-} 1_{ri-} 3_{ta-} 4_{kan-} [C]5...{lah kemuliaan-Nya di antara bangsa-} [F]6{bang-} [G]5{sa,} '
+[Dm]6...{kisahkanlah karya-karya-Nya yang ajaib} ' 6...{di antara segala} 4_{su-} 3_{ku} [G]2{bang-} [C]1{sa.} ||
+[ayat 3]
+1_{Bi-} 3_{ar-} 4_{lah} [C]5...{langit bersukacita dan bumi bersorak-} [F]6{so-} [G]5{rai,} '
+6_{bi-} 7_{ar} 1>_{ge-} [C]5...{muruhlah laut serta segala} 3_{i-} 4_{si-} [G]5{nya!} |
+1_{Bi-} 3_{ar-} 4_{lah} [C]5...{beria-ria padang dan segala yang ada di a-} [F]6{tas-} [G]5{nya,} '
+[Dm]6...{dan segala pohon di hutan ber-} 4_{so-} 3_{rak-} [G]2{so-} [C]1{rai.} ||
+[ayat 4]
+1_{Bi-} 3_{ar-} 4_{lah} [C]5...{mereka bersorak-sorai di hadapan} [F]6{Tu-} [G]5{han,} '
+6_{se-} 7_{bab} 1>_{I-} [C]5...{a datang untuk mengha-} 3_{kim-} 4_{i} [G]5{bu-} 5{mi.} |
+1_{I-} 3_{a} 4_{a-} [C]5...{kan menghakimi dunia dengan kea-} [F]6{dil-} [G]5{an,} '
+[Dm]6...{dan bangsa-bangsa dengan kese-} 4_{ti-} 3_{a-} [G]2{an-} [C]1{Nya.} ||
+
+
+== Alleluya 953
+do = d, 2/2
+tempo = 84
+[refren]
+[C](3 2){Al-} | [C]3{le-} 2 [Am]1 3 | [Em]5{lu-} 6 [G]5{ya,} . | [F]6{al-} 1>{le-} [Dm]1>{lu-} 7 | [G]5{ya.} . ||
+[ayat]
+[C]5...{Aku memberitakan kepadamu kesukaan} (3_ 4_){be-} [G]5{sar:} |
+[F]6...{Hari ini telah lahir bagimu Juruselamat, yaitu} 5_{Kris-} 4_{tus} [G]5{Tu-} 5{han.} ||

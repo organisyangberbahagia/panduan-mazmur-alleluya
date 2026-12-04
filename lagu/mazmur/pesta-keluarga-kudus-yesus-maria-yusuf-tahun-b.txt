@@ -1,0 +1,35 @@
+== Mazmur Tanggapan · Refren 077
+do = d, 4/4
+tempo = 72
+[refren]
+[C]3_{Ha-} 4_{nya} 5_{Di-} 6_{a-} 5{lah} 1>{Tu-} | [G]7{han,} 7_{Al-} 6_{lah} (7_ 6_){ki-} 5_{ta,} .= 5={se-} | [Dm]6_{la-} 5_{ma-} 4_{la-} 3_{ma-} | [G]2{nya}
+3_{I-} 4_{a} | [C]5{i-} 5{ngat} [F]6_{a-} 5_{kan} 5_{per-} 4_{jan-} | [G]3{ji-} 2{an-} [C]3{Nya.} . ||
+[ayat 1]
+3_{Ber-} 4_{syu-} [C]5...{kurlah kepada Tuhan, serukanlah na-} 6{ma-} [Em]5{Nya,} '
+1>_{mak-} [G]7...{lumkanlah perbuatan-Nya di antara bangsa-} (6_ 5_){bang-} [C]5{sa.} |
+3_{Ber-} 4_{nya-} [C]5...{nyilah bagi Tuhan, bermazmurlah ba-} 6{gi-} [Em]5{Nya,} '
+[F]6...{Percakapkanlah segala perbuatan-} 5_{Nya} 4_{yang} [G]3_{a-} 2{ja-} [C]3{ib.} ||
+[ayat 2]
+3_{Ber-} 4_{me-} [C]5...{gahlah dalam nama-Nya yang} 6{ku-} [Em]5{dus} '
+1>_{bi-} [G]7...{arlah bersuka hati orang-orang yang mencari} (6_ 5_){Tu-} [C]5{han.} |
+3_{Ca-} 4_{ri-} [C]5...{lah Tuhan dan kekuat-} 6{an-} [Em]5{Nya} '
+[F]6...{carilah sela-} 5_{lu} 4_{wa-} [G](3_ 2_){jah-} [C]3{Nya.} ||
+[ayat 3]
+3_{I-} 4_{ngat-} [C]5...{lah perbuatan ajaib yang dilaku-} 6{kan-} [Em]5{Nya,} '
+1>_{muk-} [G]7...{jizat dan ketetapan yang diucap-} (6_ 5_){kan-} [C]5{Nya,} |
+3_{hai} 4_{a-} [C]5...{nak cucu Abraham, ham-} 6{ba-} [Em]5{Nya.} '
+[F]6...{hai anak-anak Yakub,} 5_{pi-} 4_{lih-} [G](3_ 2_){an-} [C]3{Nya.} ||
+[ayat 4]
+3_{Se-} 4_{la-} [C]5...{ma-lamanya Ia ingat akan perjanji-} 6{an-} [Em]5{Nya} '
+1>_{a-} [G]7...{kan firman yang diperintahkan-Nya kepada seribu ang-} (6_ 5_){kat-} [C]5{an,} |
+3_{a-} 4_{kan} [C]5...{perjanjian yang diikat-Nya dengan A-} 6{bra-} [Em]5{ham} '
+[F]6...{dan akan sumpah-Nya ke-} 5{pa-} 4{da} [G](3_ 2_){Is-} [C]3{hak.} ||
+
+== Alleluya 951
+do = f, 2/2
+tempo = 84
+[refren]
+1{Al-} [Am]3{le-} 4{lu-} | [C]5{ya,} . [Dm]4{al-} 5{le-} | [F]6{lu-} . [G]5{ya,} . | [Am]3{al-} 4{le-} [G](3 2){lu-} | [C]1{ya.} ||
+[ayat]
+[C]5...{Dahulu kala Allah berbicara kepada nenek moyang kita,} ' 5...{dengan perantaraan pa-} 4_{ra} (3_ 2_){na-} [Am]3{bi,} |
+[Am]3...{pada zaman akhir ini Ia berbicara kepada kita,} ' 3...{dengan perantaraan A-} [Dm](4_ 3_){nak-} [G]2{Nya.} ||

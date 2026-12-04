@@ -1,0 +1,30 @@
+== Mazmur Tanggapan · Refren 058
+do = a, 4/4
+tempo = 72
+[refren]
+3_{Per-} (4 5){li-} | [Em]7_{hat-} 7_{kan-} 7{lah} [F]._ 3>_{ke-} 1>_{pa-} 7_{da} | [Em]5{ka-} 5{mi} [C]3_{ka-} 3_{sih} ._ 3_{se-} | [F]4_{tia-} 3_{Mu,} 4_{ya} 5_{Tu-}
+[C]5{han,} ._ 3={dan} 4={be-} | [Em]5_{ri-} 7_{lah} 7_{ka-} 7_{mi} [F]._ 1>={ke-} 3>={se-} 1>_{la-} 7_{mat-} | [Em]5_{an} .= 3={yang} 3_{da-} 5_{ri} [F]5{pa-} 4{da-} | [Em]3{Mu.} . ._ ||
+[ayat 1]
+[C]3...{Aku ingin mende-} [F]4...{ngarkan apa yang hendak difirmankan} [C]5{Tu-} 5{han.} '
+[Em]5...{Bukankah} 7...{Ia hendak berbicara tentang} (1>_ 7_){da-} [C]5{mai?} |
+[C]3...{Sungguh, kesela-} [F]4...{matan dari} [G]5...{Tuhan dekat pada orang-orang yang} 7{tak-} 7{wa,} '
+[Em]7...{dan kemuliaan-Nya diam di negeri} (5_ 7_){ki-} [C]1>{ta.} ||
+[ayat 2]
+[C]3...{Kasih dan keseti-} [F]4...{aan akan berte-} [C]5{mu,} '
+[Em]5...{keadilan dan damai se-} 7...{jahtera akan berpe-} (1>_ 7_){luk-} [C]5{an.} |
+[C]3_{Ke-} 3_{se-} 3_{ti-} [F]4...{aan akan} [G]5...{tumbuh dari} 7{bu-} 7{mi,} '
+[Em]7...{dan keadilan akan merunduk dari} (5_ 7_){la-} [C]1>{ngit.} ||
+[ayat 3]
+[C]3...{Tuhan sen-} [F]4...{diri akan memberikan kesejahte-} [C]5{ra-} 5{an,} '
+[Em]5...{dan negeri} 7...{kita akan memberikan} (1>_ 7_){ha-} [C]5{sil.} |
+[C]3_{Ke-} 3_{a-} [F]4...{dilan akan ber-} [G]5...{jalan di hadap} 7{an-} 7{Nya,} '
+[Em]7...{dan damai akan menyusul di bela-} (5_ 7_){kang-} [C]1>{Nya.} ||
+
+== Alleluya 962
+do = a, 4/4
+tempo = 76
+[refren]
+3_{Al-} [F]4{le-} 5{lu-} | [Em]3{ya,} ._ [C]3_{al-} 4{le-} 5{lu-} | [Em]7{ya,} ._ 7_{al-} [G]5{le-} (7_ 1>_){lu-} | [Em]3>{ya,} ._ 3>_{al-} [C]4>{le-} 5>{lu-} | [Em]3>{ya.} ._ ||
+[ayat]
+3_{Si-} 4_{ap-} [C]5...{kanlah jalan bagi Tuhan, luruskanlah jalan} 7_{ba-} 1>_{gi-} [G]7{Nya;} |
+5_{dan} 1>_{se-} [G]7...{mua orang akan melihat keselamatan yang dari} (5_ 4_){Tu-} [Em]3{han.} ||

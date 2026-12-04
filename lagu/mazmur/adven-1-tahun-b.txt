@@ -1,0 +1,30 @@
+== Mazmur Tanggapan · Refren 074
+do = d, 4/4
+tempo = 72
+[refren]
+[C]3{Ya} (5_ 4_){Al-} [Am]3_{lah} 3_{pu-} 3_{lih-} 3_{kan-} | [Dm]4{lah} (5_ 6_){ka-} [G]5{mi,} 6_{bu-} 6_{at-} | [C]5{lah} 5_{wa-} 5_{jah-} [F]4_{Mu} 4_{ber-} (3_ 4_){si-} | [G]5{nar,}
+6:1/3{ma-} 5:1/3{ka} 4:1/3{se-} [C]3_{la-} 3_{mat-} [G]2{lah} | [C](3_ 2_){ka-} 1{mi.} [(G)]. . ||
+[ayat 1]
+[C]3...{Hai gembala Isra-el,} [Em]5...{pasanglah te-} 6_{li-} 5_{nga-} [G]5{Mu,} '
+[Am]3...{Engkau, yang duduk di atas para} 4{ke-} [C]5{rub,} |
+[F]6...{tampillah ber-} 5{si-} 6{nar,} '
+[Dm]6_{bang-} 5_{kit-} 4_{kan-} 3...{lah keperkasa-} [G](3_ 2_){an-} [C]3{Mu.} ||
+[ayat 2]
+[C]3...{Ya Allah semesta a-} [Em]5...{lam, kemba-} (6_ 5_){li-} [G]5{lah,} '
+[Am]3...{pandanglah dari langit, dan li-} 4{hat-} [C]5{lah!} |
+[F]6...{Tengoklah pohon anggur} 5{i-} 6{ni,} '
+[Dm]6_{lin-} 5_{dung-} 4_{i-} 3...{lah batang yang ditanam oleh tangan ka-} [G](3_ 2_){nan-} [C]3{Mu!} ||
+[ayat 3]
+[C]3...{Kiranya tangan-Mu melindungi} [Em]5...{o-rang yang ada di sebelah ka-} (6_ 5_){nan-} [G]5{Mu,} '
+[Am]3...{anak manusia yang telah Kauteguhkan bagi di-} 4{ri-} [C]5{Mu.} |
+[F]6...{Maka kami tidak akan menyimpang dari pa-} 5{da-} 6{Mu.} '
+[Dm]6_{Bi-} 5_{ar-} 4_{lah} 3...{kami hidup, maka kami akan menyerukan na-} [G](3_ 2_){ma-} [C]3{Mu.} ||
+
+== Alleluya 951
+do = f, 2/2
+tempo = 84
+[refren]
+1{Al-} [Am]3{le-} 4{lu-} | [C]5{ya,} . [Dm]4{al-} 5{le-} | [F]6{lu-} . [G]5{ya,} . | [Am]3{al-} 4{le-} [G](3 2){lu-} | [C]1{ya.} ||
+[ayat]
+[C]5...{Perlihatkanlah kepada kami kasih setia-Mu,} 4_{ya} (3_ 2_){Tu-} [Am]3{han} |
+[Am]3...{dan berikanlah kepada kami keselamatan yang dari} [Dm]4_{pa-} 3_{da-} [G]2{Mu.} ||

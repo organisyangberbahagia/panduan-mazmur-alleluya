@@ -1,0 +1,35 @@
+== Mazmur Tanggapan · Refren 008
+do = c, 4/4
+tempo = 72
+[refren]
+1{Se-} | [C]5{ga-} 3{la} 1{u-} 5{jung} | [F]6{bu-} . [C]5{mi} 5_{t’lah} 5_{me-} | [F]6{li-} 7{hat} [Am]1>{ke-} 7_{se-} 7_{la-} | [D]6{mat-} . [G]5{an} (6_ 7_){yang} | [C]1>{da-} . 5{tang} . |
+[F]6{da-} 5{ri} [Dm]4{Al-} 3{lah} | [G]2{ki-} . [C]1{ta.} ||
+[ayat 1]
+1_{Nya-} 3_{nyi-} 4_{kan-} [C]5...{lah lagu baru bagi} [F]6{Tu-} [G]5{han,} '
+6_{se-} 7_{bab} 1>_{I-} [C]5...{a telah melakukan karya-karya} 3_{yang} 4_{a-} [G]5{ja-} 5{ib;} |
+1_{ke-} 1_{se-} 3_{la-} 4_{ma-} [C]5...{tan telah dikerjakan oleh tangan ka-} [F]6_{nan-} [G]5{Nya,} '
+[F]6...{oleh lengan-} 4_{Nya} 3_{yang} [G]2{ku-} [C]1{dus.} ||
+[ayat 2]
+1_{Tu-} 3_{han} 4_{te-} [C]5...{lah memperkenalkan keselamatan yang datang dari pa-} [F]6_{da-} [G]5{Nya,} '
+6_{I-} 7_{a} 1>_{te-} [C]5...{lah menyatakan keadilan-Nya di hadapan} 3_{pa-} 4_{ra} [G]5{bang-} 5{sa.} |
+1_{I-} 1_{a} 3_{i-} 4_{ngat} [C]5...{akan kasih dan kesetia-} [F]6_{an-} [G]5{Nya} '
+[F]6...{terhadap ka-} 4_{um} 3_{I-} [G]2{sra-} [C]1{el.} ||
+[ayat 3]
+1_{Se-} 3_{ga-} 4_{la} [C]5...{ujung bumi telah melihat kesela-} [F]6{mat-} [G]5{an} '
+6_{yang} (7_ 1>_){da-} [C]5...{tang dari} 3_{Al-} 4_{lah} [G]5{ki-} 5{ta.} |
+1_{Ber-} 3_{so-} 4_{rak-} [C]5...{sorailah bagi Tuhan, hai seluruh} [F]6_{bu-} [G]5{mi,} '
+[F]6...{bergembiralah dan} 4_{ber-} 3_{maz-} [G]2{mur-} [C]1{lah.} ||
+[ayat 4]
+1_{Ber-} 3_{maz-} 4_{mur-} [C]5...{lah bagi Tuhan dengan ke-} [F]6{ca-} [G]5{pi,} '
+6_{de-} 7_{ngan} 1>_{ke-} [C]5...{capi dan} 3_{la-} 4_{gu} [G]5{mer-} 5{du;} |
+1_{de-} 3_{ngan} 4_{na-} [C]5...{firi dan sangkakala yang} [F]6_{nya-} [G]5{ring} '
+[F]6...{bersorak-sorailah di hadapan Raja,} 4_{yak-} 3_{ni} [G]2{Tu-} [C]1{han.} ||
+
+== Alleluya 951
+do = f, 2/2
+tempo = 84
+[refren]
+1{Al-} [Am]3{le-} 4{lu-} | [C]5{ya,} . [Dm]4{al-} 5{le-} | [F]6{lu-} . [G]5{ya,} . | [Am]3{al-} 4{le-} [G](3 2){lu-} | [C]1{ya.} ||
+[ayat]
+[C]5...{Fajar suci menyinari kita,} ' 5...{marilah menyembah Tuhan, hai semu-} 4_{a} (3_ 2_){bang-} [Am]3{sa,} |
+[Am]3...{sebab cahaya gemilang telah turun ke} (4_ 3_){du-} [G]2{nia.} ||

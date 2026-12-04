@@ -1,0 +1,30 @@
+== Mazmur Tanggapan · Refren 005
+do = f, 2/4
+tempo = 72
+[refren]
+[C]5<{A-} 1_{ku} 2_{hen-} | [Am]3{dak} 3_{me-} 6_{nya-} | [Em]5{nyi-} 3{kan} | [F]4{ka-} 4_{sih} 4_{se-} | [G]3_{ti-} 2_{a} 5{Tu-} | [C]3_{han} 1_{se-} [G]2_{la} 5<_{ma-} | [C]3{la-} [G]2{ma-} | [C]1{nya.} . ||
+[ayat 1]
+1_{Eng-} 2_{kau} [C]3...{berkata ya Tuhan, “Telah Kuikat perjanjian dengan orang} 4_{pi-} 3_{lih-} 2_{an-} [Am]3{Ku.} '
+[Dm]2...{Aku telah bersumpah kepada Daud,} 1_{ham-} 3_{ba-} [G]2{Ku:} |
+3_{A-} 4_{ku} [C]5...{hendak menegakkan anak cucumu untuk sela-} 6_{ma-} 5_{la-} 4_{ma-} [Am]3{nya,} '
+[Dm]2...{dan membangun takhtamu turun-} 3{te-} [G](4_ 2_){mu-} [C]1{run.”} ||
+[ayat 2]
+1_{Ber-} 2_{ba-} [C]3...{hagialah bangsa yang tahu ber-} 4_{so-} 3_{rak-} 2_{so-} [Am]3{rai,} '
+[Dm]2...{ya Tuhan, mereka hidup dalam cahaya} 1_{wa-} 3_{jah-} [G]2{Mu.} |
+3_{Ka-} 4_{re-} [C]5...{na nama-Mu mereka bersorak-sorai se-} 6_{pan-} 5_{jang} 4_{ha-} [Am]3{ri,} '
+[Dm]2...{dan karena keadilan-Mu mereka berme-} 3{gah-} [G](4_ 2_){me-} [C]1{gah} ||
+[ayat 3]
+1_{Di-} 2_{a} [C]3...{pun akan berseru kepada-Ku, “Bapa-} 4_{ku-} 3_{lah} 2_{Eng-} [Am]3{kau,} '
+[Dm]2...{Allahku dan gunung batu kesela-} 1_{mat-} 3_{an-} [G]2{ku.”} |
+3_{Un-} 4_{tuk} [C]5...{selama-lamanya Aku akan memelihara kasih setia-Ku} 6_{ba-} 6_{gi} (5_ 4_){di-} [Am]3{a,} '
+[Dm]2...{dan perjanjian-Ku dengannya akan Kupe-} 3{gang} [G](4_ 2_){te-} [C]1{guh.} ||
+
+
+== Alleluya 955
+do = es, 2/2
+tempo = 84
+[refren]
+[C]5{Al-} . [Am](6 5){le-} | [Dm](4 3){lu-} 2{ya,} 0 | [G]4{al-} . (5 4){le-} | [C](3 2){lu-} [Am]1{ya,} 3{al-} | [Dm]2{le-} . [G](1 7<){lu-} | [C]1{ya.} . ||
+[ayat]
+1_{Be-} 2_{sok} [C]3...{kejahatan dunia akan di-} (2_ 1_){le-} [Dm]2{bur,} |
+[F]4...{dan Penyelamat dunia akan merajai} (3_ 4_){ki-} [G]5{ta.} ||

@@ -1,0 +1,25 @@
+== Mazmur Tanggapan · Refren 007
+do = bes, 4/4
+tempo = 72
+[refren]
+[C]1>{Ha-} 1>{ri} [G]7{i-} 7_{ni} 5_{ca-} | [Am]6{ha-} 5{ya} (4_ 3_){tu-} 3{run} | [Dm](2_ 6_){a-} (1>_ 6_){tas} | [G]7{ki-} 7{ta,} . 0_ 7_{se-} |
+[C]1>{bab} . [G]2>{Tu-} (1>_ 2>_){han} | [C]3>{la-} . 1>{hir} [F]6_{ba-} 1>_{gi} | [G](2> ._ 1>_){ki-} [C]1>{ta.} . ||
+[ayat 1]
+1>_{Tu-} [C]1>...{han adalah Raja, biarlah bumi bersorak-} (6_ 7_){so-} [Am]1>{rai,} '
+6_{bi-} [F]6...{ar-lah banyak pulau ber-} 1>_{su-} 7_{ka-} 6{ci-} [G]5{ta!} |
+1>_{La-} [C]1>...{ngit memberitakan ke-} 6_{a-} 7_{dil-} [Am]1>{an-} 1>{Nya,} '
+[G]5...{dan segala bangsa melihat ke-} 6_{mu-} 1>_{lia-} 2>{an-} [C]1>{Nya.} ||
+[ayat 2]
+1>_{Te-} [C]1>...{rang sudah terbit bagi orang} (6_ 7_){be-} [Am]1>{nar,} '
+6_{dan} [F]6...{suka-cita bagi orang-orang yang} 1>_{tu-} 7_{lus} 6{ha-} [G]5{ti.} |
+1>_{Ber-} [C]1>...{sukacitalah karena Tuhan, hai orang-} 6_{o-} 7_{rang} [Am]1>{be-} 1>{nar,} '
+[G]5...{dan nyanyikanlah syukur bagi nama-} 6_{Nya} 1>_{yang} 2>{ku-} [C]1>{dus.} ||
+
+== Alleluya 953
+do = d, 2/2
+tempo = 84
+[refren]
+[C](3 2){Al-} | [C/G]3{le-} 2 [Am]1 3 | [Em]5{lu-} 6 [G]5{ya,} . | [F]6{al-} 1>{le-} [Dm]1>{lu-} 7 | [G]5{ya.} . ||
+[ayat]
+[C]5...{Kemuliaan bagi Allah di tempat yang} 3_{ma-} 4_{ha-} [G]5{ting-} 5{gi,} |
+[F]6...{dan damai sejahtera di bumi bagi orang yang berkenan} 5_{ke-} 4_{pa-} [G]5{da-} 5{Nya.} ||

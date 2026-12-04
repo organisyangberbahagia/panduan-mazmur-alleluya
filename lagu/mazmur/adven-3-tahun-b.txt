@@ -1,0 +1,29 @@
+== Mazmur Tanggapan · Refren 075
+do = f, 2/4
+tempo = 72
+[refren]
+3_{Ji-} 4_{wa-} | [C]5{ku} ._ 5_{ber-} | [F]4{so-} 4{rak-} | [C](3_ 2_){so-} 1_{rai} 1_{di} | [F]4{da-} 4{lam} | [Am](3_ 2_){Al-} 3{lah-} | [C]1{ku.} . | [(G)]. ||
+[ayat 1]
+[C]3...{Aku mengagungkan} [G]2{Tu-} [Am]3{han} '
+[C]3...{hatiku bersukaria karena Allah, penye-} 3_{la-} 5_{mat-} [G]5{ku.} |
+[Dm]4...{Sebab Ia memperhatikan daku. hamba-Nya yang hina} 3{i-} [G]2{ni.} '
+2{Mu-} [Dm]4...{lai sekarang aku disebut Yang Bahagia, oleh seka-} [G]3_{li-} 2_{an} [C]3{bang-} 1{sa.} ||
+[ayat 2]
+[C]3...{Sebab perbuatan besar dikerjakan bagiku oleh Yang Mahaku-} [G]2{a-} [Am]3{sa,} '
+[C]3...{kuduslah} 3_{na-} 5_{ma-} [G]5{Nya.} |
+[Dm]4...{Kasih sayang-Nya turun-te-} 3{mu-} [G]2{run,} '
+2{ke-} [Dm]4...{pada o-} [G]3_{rang} 2_{yang} [C]3{tak-} 1{wa.} ||
+[ayat 3]
+[C]3...{Orang lapar dikenyangkan-Nya dengan keba-} [G]2{ik-} [Am]3{an,} '
+[C]3...{orang kaya diusir-Nya pergi dengan ta-} 3_{ngan} 5_{ko-} [G]5{song.} |
+[Dm]4...{Menurut janji-Nya kepada leluhur} 3{ki-} [G]2{ta,} '
+2{Al-} [Dm]4...{lah telah menolong Isra-} [G]3_{el,} 2_{ham-} [C]3{ba-} 1{Nya.} ||
+
+== Alleluya 960
+do = f, 4/4
+tempo = 76
+[refren]
+6<_{Al-} [Dm](1_ 2_){le-} | [C]3{lu-} 3{ya,} [Am]._ 2_{al-} (3_ 5_){le-} | [C](5= 6= 5_){lu-} 5{ya,} [Am]._ 3_{al-} [Dm](2_ 1_){le-} | [F](2_ 1_){lu-} [C]1{ya.} ._ ||
+[ayat]
+[C]3...{Roh Tuhan ada} 1_{pa-} 2_{da-} [Am]3{ku.} |
+[F]1...{Ia telah mengutus aku untuk menyampaikan kabar ba-ik} ' 1...{kepada orang-orang} [Dm](6<_ 1_){seng-} [F](2_ 1_){sa-} [C]1{ra.} ||
