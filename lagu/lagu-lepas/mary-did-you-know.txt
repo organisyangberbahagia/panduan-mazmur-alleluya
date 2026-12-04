@@ -1,0 +1,89 @@
+== Mary, Did You Know?
+do = d, 4/4
+tempo = 112
+# Chord ditulis relatif ke do = C (partitur asli dalam D: Bm → Am, F#m/A → Em/G, Em → Dm, F# → E, A → G, D → C, A/C# → G/B)
+# Tanda musik: !mp !mf !f !ff, !< (cresc.), !> (decresc.), !rit, !atempo, !fermata, !aksen, !"teks|arti"
+[bagian Intro (instrumen)]
+!"Flowing, Bright, not Slow (M.M. 110–116)|mengalir dan cerah, jangan lambat (♩ = 110–116)" [Am]0 0_ 1>_ ._ 3_ . | [Em/G]2 ._ 5_ . . | [Dm]0 0_ 1_ ._ 2_ . | [Em]7< . . . |
+[Am]0 0_ 6<_ ._ 3_ . | [Em/G]2 ._ 5_ . . | [Dm]0_ 2_ 3_ 4_ ._ 5_ . ||
+[bagian Bait 1]
+S: [E]!mp !"unisono SA|sopran dan alto menyanyikan nada yang sama" 0 0 6<_{Ma-} 7<_{ry,} 1_{did} 2_{you} | [Am]3{know} . 0_ 6<_{that} 3_{your} 2_{ba-} | [Em/G]. 1_{by} 7<_{boy} . 0_ 7<_{will} | [Dm]6<_{one} 7<_{day} ._ 1_{walk} ._ 2_{on} ._ 1_{wa-} | [E]._ 7<_{ter?} . 0 0 |
+A: 0 0 6<_ 7<_ 1_ 2_ | 3 . 0_ 6<_ 3_ 2_ | . 1_ 7<_ . 0_ 7<_ | 6<_ 7<_ ._ 1_ ._ 2_ ._ 1_ | ._ 7<_ . 0 0 |
+T: 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | !mp 0 0 6<_{Ma-} 7<_{ry,} 1_{did} 2_{you} |
+B: 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 6<_ 7<_ 1_ 2_ |
+S: [Am]0 0 0 0 | [Em/G]0 0 0 0 | [Dm]0 0 0 0 | [E]0 0 !mf 0_ 3_{Did} 6_{you} 6_{know} |
+A: 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0_ 3_ 4_ 4_ |
+T: 3{know} . 0_ 6<_{that} 3_{your} 2_{ba-} | . 1_{by} 7<_{boy} . 0_ 7<_{will} | 6<_{save} 7<_{our} ._ 1_{sons} ._ 2_{and} ._ 4_{daugh-} | ._ 3_{ters?} . 0_ 3_{Did} 1>_{you} 1>_{know} |
+B: 3 . 0_ 6<_ 3_ 2_ | . 1_ 7<_ . 0_ 7<_ | 6<_ 7<_ ._ 1_ ._ 2_ ._ 4_ | ._ 3_ . 0_ 3_ 6_ 6_ |
+S: [Dm]. . ._ 0_ 0 | [G]0 0 0 0_ 2_{has} | [C]3{come} 5_{to} 5_{make} [G/B]._ 6_{you} ._ 6_{new?} | [Am]. . 0 !mp 0_ 3_{This} |
+A: . . ._ 0_ 0 | 0 0 0 0_ 2_ | 3 5_ 5_ ._ 3_ ._ 3_ | . . 0 0_ 3_ |
+T: . . ._ 7_{that} 1>_{your} 7_{ba-} | . 6_{by} 5_{boy} . 0_ 2_{has} | 3{come} 5_{to} 5_{make} ._ 1>_{you} ._ 1>_{new?} | . . 0 0 |
+B: . . ._ 7_ 1>_ 7_ | . 6_ 5_ . 0_ 2_ | 3 5_ 5_ ._ 6_ ._ 6_ | . . 0 0 |
+S: [Dm]4{CHILD} 3_{that} 2_{you} . 1_{de-} 2_{liv-} | [Dm]._ 3_{ered} . 0 0_ !< 3_{will} | [Esus4]3{soon} 3_{de-} 3_{liv-} !> ._ (4_ 3_){er} 3_{you} | [E]. 0 !mp 6<_{Ma-} 7<_{ry,} 1_{did} 2_{you} |
+A: 4 3_ 2_ . 1_ 2_ | ._ 3_ . 0 0_ 3_ | 3 3_ 3_ ._ (4_ 3_) 3_ | . 0 6<_ #5<_ 6<_ 7<_ |
+T: 0 0 0 0 | 0 0 0 0_ 3_{will} | 3{soon} 3_{de-} 3_{liv-} ._ (4_ 3_){er} 3_{you} | . 0 0 0 |
+B: 0 0 0 0 | 0 0 0 0_ 3_ | 3 3_ 3_ ._ (4_ 3_) 3_ | . 0 0 0 |
+[bagian Bait 2]
+S: [Am]3{know} . 0_ 6<_{that} 3_{your} 2_{ba-} | [Em/G]. 1_{by} 7<_{boy} . 0_ 7<_{will} | [Dm]6<_{give} 7<_{sight} ._ 1_{to} ._ 2_{a} ._ 1_{blind} | [E]._ 7<_{man?} . [Em/G]0 0 |
+A: 1 . 0_ 6<_ 1_ 7<_ | . 6<_ 5<_ . 0_ 5<_ | 4<_ 5<_ ._ 6<_ ._ 7<_ ._ 6<_ | ._ #5<_ . 0 0 |
+T: 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 !mp 6_{Ma-} 5_{ry,} 3_{did} 2_{you} |
+B: 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 6_ 5_ 3_ 2_ |
+S: [Am]0_ 1_{Did} 2_{you} 3_{know} ._ 6<_{that} 3_{your} 2_{ba-} | [Em/G]. 1_{by} 7<_{boy} . 0_ 7<_{will} | [Dm]!< 6<{calm} 7<_{a} 1_{storm} ._ 2_{with} ._ 4_{his} | [E]._ 3_{hand?} . !mf 0_ 3_{Did} 6_{you} 6_{know} |
+A: 0_ 6<_ 7<_ 1_ ._ 6<_ 1_ 7<_ | . 6<_ 5<_ . 0_ 5<_ | 4< 5<_ 6<_ ._ 7<_ ._ 6<_ | ._ #5<_ . 0_ 3_ 4_ 4_ |
+T: 3{know?} . . . | 0 0 0 0 | 0 0 0 0 | 0 0 !mf 0_ 3_{Did} 1>_{you} 1>_{know} |
+B: 3 . . . | 0 0 0 0 | 0 0 0 0 | 0 0 0_ 3_ 6_ 6_ |
+S: [Dm]. . ._ 7_{that} 1>_{your} 7_{ba-} | [G]. 6_{by} 5_{boy} . 0_ 2_{has} | [C]3{walked} 5_{where} 5_{an-} [G/B]._ 5_{gels} !> !"*|trod = menapaki: bayi Yesus telah berjalan di jalan yang sudah disiapkan para malaikat" ._ 6_{trod?} | [Am]. . !mp 0_ 2_{And} 2_{when} 3_{you} |
+A: . . ._ 2_ 3_ 2_ | . 1_ 7<_ . 0_ 7<_ | 1 3_ 3_ ._ 2_ ._ 3_ | . . 0_ 2_ 2_ 3_ |
+T: . . ._ 7_{that} 1>_{your} 7_{ba-} | . 6_{by} 5_{boy} . 0_ 5_{has} | 5{walked} 1>_{where} 7_{an-} ._ 7_{gels} ._ 1>_{trod?} | . . 0 0 |
+B: . . ._ 7_ 1>_ 7_ | . 6_ 5_ . 0_ 5_ | 1 1_ 7<_ ._ 7<_ ._ 6<_ | . . 0 0 |
+S: [Dm]4{kiss} 3_{your} 2_{lit-} . 1_{tle} 2_{ba-} | [Dm]._ 3_{by} . 0 !< 0_ 2_{you've} | [Esus4]3{kissed} 3_{the} 3_{face} ._ 4_{of} ._ 3_{God.} | [E]. !mf 0_ 3_{Oh,} 3_{Ma-} 2_{ry,} ._ 1={did} 7<={you} |
+A: 4 3_ 2_ . 1_ 2_ | ._ 3_ . 0 0_ 2_ | 7< 7<_ 7<_ ._ 7<_ ._ 7<_ | . 0_ 3_ 3_ 2_ ._ 1= 7<= |
+T: 0 0 0 0 | 0 0 0 0_ 6_{you've} | 6{kissed} 6_{the} 6_{face} ._ 6_{of} ._ #5_{God.} | . 0 0 0 |
+B: 0 0 0 0 | 0 0 0 0_ 4_ | 3 3_ 3_ ._ 3_ ._ 3_ | . 0 0 0 |
+S: [Am]7< ._ 1_ . . | [G]2 ._ 1_ . . | [Dm]!< 3{Oh…} . . 4 | [Esus4]!> 2 . [E]. . |
+A: 5<{know…?} ._ 6<_ . . | 7< ._ 6<_ . . | 1{Oh…} . . 2 | 7< . . . |
+T: 0 0 0 0 | 0 0 0 0 | 5{Oh…} . . 6 | . . !mf #5_{Ma-} 7_{ry,} 7_{did} 1>_{you} |
+B: 0 0 0 0 | 0 0 0 0 | 2 . . . | 3 . . . |
+[bagian Bagian puncak]
+S: [Am]0 !mf 0_ 1_{Ma-} ._ 3_{ry} 3_{did} 6_{you} | [Am/G]6{know?} . . . | [Dm/F]. . [Dm]. 6_{did} 6_{you} | [Esus4]!aksen 6{know?} !> . . . | [E]#5 . . 0_ #5_{The} |
+A: 0 !mf 0_ 1_{Ma-} ._ 3_{ry,} 3_{did} 3_{you} | 3{know?} ._ 3_{Ma-} ._ 4_{ry} 3_{did} 2_{you} | 3{know,} . 4{you} . | 3{know?} . . . | . . . 0_ 3_{The} |
+T: 1>{know…} . . . | . . . . | 1>{did} . 6{you} . | 7{know?} . . . | . . . 0_ 7_{The} |
+B: 0 0 !mf 6{Ma-} . | 5{ry,} . . 5_{did} 5_{you} | 4{know,} . . 4_{did} 4_{you} | 3{know?} . . . | . . . 0_ 3_{The} |
+S: [F]!f 6{blind} 6_{will} 6_{see,} . 0_ 6_{the} | [G/F]7{deaf} 1>_{will} 7_{hear,} . 0_ 7_{the} | [Am]1>{dead} ._ 6_{will} 6{live} [Em]5_{a-} [Am]6_{gain} | [Am]. . 0 0_ 5_{The} |
+A: 4 4_ 4_ . 0_ 4_ | 5 6_ 5_ . 0_ 5_ | 3 ._ 3_ 3 2_ 3_ | . . 0 0_ 3_ |
+T: 6{blind} 6_{will} 6_{see,} . 0_ 6_{the} | 7{deaf} 1>_{will} 2>_{hear,} . 0_ 2>_{the} | 1>{dead} ._ 1>_{will} 1>{live} 7_{a-} 1>_{gain} | . . 0 0_ 1>_{The} |
+B: 4 4_ 4_ . 0_ 4_ | 5 6_ 7_ . 0_ 7_ | 6 ._ 6_ 6 3_ 6_ | . . 0 0_ 5_ |
+S: [Dm]!"with accent.|setiap nada diberi tekanan" 6{lame} 7{will} 6{leap,} 0_ 6_{the} | [Em]7{dumb} [C/E]1>{will} [E]7{speak,} 0_ 7_{the} | [Am]!aksen 1>{prais-} !< 7_{es} 6_{of} ._ 7_{the} !ff ._ 7_{lamb!} | [Esus4]. . . . | [E]!fermata . . 0 0 |
+A: 4 4 4 0_ 4_ | 5 5 #5 0_ #5_ | 6 5_ 3_ ._ 6_ ._ 6_ | . . . . | #5 . 0 0 |
+T: 1>{lame} 1>{will} 1>{leap,} 0_ 1>_{the} | 2>{dumb} 2>{will} 2>{speak,} 0_ 2>_{the} | 3>{prais-} 2>_{es} 1>_{of} ._ 3>_{the} ._ 3>_{lamb!} | . . . . | . . 0 0 |
+B: 2 2 2 0_ 2_ | 3 3 3 0_ 3_ | 6 6_ 6_ ._ 6_ ._ 3_ | . . . . | . . 0 0 |
+[bagian Bait 3]
+S: !rit !mp 3 2 0 1_ 7<_ | [Am]!atempo 6< . ._ 6<_ 3_ 2_ | [Em/G]. 1_ 7<_ . 0_ 7<_ | [Dm]6< 7<_ 1_ ._ 2_ ._ 1_ | [E]._ 7<_ ._ 0_ 6<_{Ma-} 7<_{ry} 1_{did} 2_{you} |
+A: 3{Ma-} 2{ry,} 0 1_{did} 7<_{you} | 6<{know…} . ._ 6<_{that} 1_{your} 7<_{ba-} | . 6<_{by} 5<_{boy} . 0_ 7<_{is} | 6<{Lord} 7<_{of} 1_{all} ._ 2_{cre-} ._ 1_{a-} | ._ 7<_{tion?} ._ 0_ 0 0 |
+T: 0 0 0 0 | 0 0 6{Know…} . | 5 . . . | 0 0 4{Know…} . | 3 . . . |
+B: 0 0 0 0 | 0 0 6 . | 5 . . . | 0 0 4 . | 3 . . . |
+S: [Am]3{know…} . ._ 6<_{that} 3_{your} 2_{ba-} | [Em/G]. 1_{by} 7<_{boy} . 0_ 7<_{will} | [Dm]!< 6<_{one} 7<_{day} ._ 1_{rule} ._ 2_{the} ._ 4_{na-} | [Esus4]._ 3_{tions?} [E]. !f 0_ 3_{Did} 6_{you} 6_{know} |
+A: 0_ 6<_{Did} 7<_{you} 1_{know} ._ 6<_{that} 1_{your} 7<_{ba-} | . 6<_{by} 5<_{boy} . 0_ 7<_{will} | 6<_{one} 7<_{day} ._ 1_{rule} ._ 2_{the} ._ 4_{na-} | ._ 3_{tions?} . 0_ 3_{Did} 4_{you} 4_{know} |
+T: 0_ 3_{Did} 3_{you} 6_{know} ._ 3_{that} 6_{your} 5_{ba-} | . 3_{by} 3_{boy} . 0_ 7<_{will} | 6<_{one} 7<_{day} ._ 1_{rule} ._ 2_{the} ._ 4_{na-} | ._ 3_{tions?} . 0_ 3_{Did} 1>_{you} 1>_{know} |
+B: 0_ 3_ 3_ 6_ ._ 3_ 6_ 5_ | . 3_ 3_ . 0_ 7<_ | 6<_ 7<_ ._ 1_ ._ 2_ ._ 4_ | ._ 3_ . 0_ 3_ 2_ 2_ |
+S: [Dm]. . ._ 7_{that} 1>_{your} 7_{ba-} | [G]. 6_{by} 5_{boy} . 0_ 2_{is} | [C]3_{hea-} 5_{ven's} ._ 1>_{per-} [G/B]._ 7_{fect} ._ 6_{lamb?} | [Am]!> . . . . |
+A: . . ._ 5_ 6_ 5_ | . 3_ 2_ . 0_ 2_ | 3_ 5_ ._ 6_ ._ 5_ ._ 3_ | . . . . |
+T: . . ._ 2>_{that} 3>_{your} 2>_{ba-} | . 1>_{by} 7_{boy} . 0_ 2_{is} | 3_{hea-} 5_{ven's} ._ 3>_{per-} ._ 2>_{fect} ._ 1>_{lamb?} | . . . . |
+B: . . ._ 2_ 2_ 5_ | . 5_ 5_ . 0_ 2_ | 3_ 5_ ._ 1>_ ._ 7_ ._ 6_ | . . . . |
+[bagian Penutup]
+S: [Em/G]0 0 0 !mp [Am]3{This} | [Dm]4{sleep-} 3_{ing} 2_{CHILD} . 1_{you're} 2_{hold-} | [Dm]._ 3_{ing} . !"rit. & freely|makin lambat, dinyanyikan dengan bebas" 0 1_{is} 2_{the} | [Esus4]!< 3{GREAT} . . 0 |
+A: 0 0 0 3 | 4 3_ 2_ . 1_ 2_ | ._ 3_ . 0 1_ 2_ | 3 . . 0 |
+T: 0 0 0 3{This} | 4{sleep-} 3_{ing} 2_{CHILD} . 1_{you're} 2_{hold-} | ._ 3_{ing} . 0 1_{is} 2_{the} | 3{GREAT} . . 0 |
+B: 0 0 0 3 | 4 3_ 2_ . 1_ 2_ | ._ 3_ . 0 1_ 2_ | 3 . . 0 |
+S: [E7]!"freely, do not rush|bebas, jangan terburu-buru" #5{I} . . 6 | [Am]!ff !atempo 6{AM!} . . . | [Em/G]7 . . . | [Dm]0 0 0 0 |
+A: 4 . . 3 | 3 . . . | . . . . | 0 0 0 0 |
+T: 2>{I} . . . | 1>{AM!} . . . | . . . . | 0 0 0 0 |
+B: 7 . . . | 6 . . . | 5 . . . | 0 0 0 0 |
+S: [E]0 0_ 3_{THE} 3{GREAT} [E7]#5{I} | [Am]6{AM!} . . . | [Em/G]7 . . . | [Dm]!rit 0 0 0 0 |
+A: 0 0_ 3_ 3 4 | 3 . . . | . . . . | 0 0 0 0 |
+T: 0 0_ 3_{THE} 3{GREAT} 2>{I} | 1>{AM!} . . . | . . . . | 0 0 0 0 |
+B: 0 0_ 3_ 3 3 | 6 . . . | 5 . . . | 0 0 0 0 |
+S: [Esus4]0 0 [E]!mp 3_{Ma-} 2_{ry} 1_{did} 7<_{you} | [Am]!fermata 6<{know?} . . . ||
+A: 0 0 3_ 2_ 1_ 7<_ | 6< . . . ||
+T: 0 0 3_{Ma-} #5_{ry} 6_{did} 7_{you} | 6{know?} . . . ||
+B: 0 0 3_ #5_ 6_ 7_ | 6 . . . ||
