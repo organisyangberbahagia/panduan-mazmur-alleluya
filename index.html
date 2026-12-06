@@ -145,7 +145,7 @@ main{padding:8px max(4vw,16px) 30px}
 .tm ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 18px}
 .tm li{display:flex;gap:8px;align-items:baseline}.tm li>span:first-child{min-width:4.2em;font:italic 700 16px Georgia,serif;color:var(--vio2)}
 .sys{display:flex;flex-wrap:wrap;align-items:flex-start;row-gap:14px;margin:12px 0 18px}
-.sb{display:grid;column-gap:0;row-gap:7px;padding:0 8px;border-left:1.5px solid color-mix(in srgb,var(--mute) 60%,transparent);font:500 20px/1 "DM Sans";font-variant-numeric:tabular-nums}
+.sb{flex:none;display:grid;column-gap:0;row-gap:7px;padding:0 8px;border-left:1.5px solid color-mix(in srgb,var(--mute) 60%,transparent);font:500 20px/1 "DM Sans";font-variant-numeric:tabular-nums}
 .sys .brk{flex-basis:100%;height:0}#score.nobar .sb:not(.lab){border-left-color:transparent;padding:0 4px}.sb.lab{border-left:0;padding:0 6px 0 0;font:700 14px "DM Sans";color:var(--mute)}
 .sb.lab span{display:flex;align-items:flex-end;padding-bottom:6px}
 .sb .g{display:flex;align-items:flex-end;cursor:pointer;padding:0 1px}
@@ -566,8 +566,11 @@ function satbHTML(s,sh){const U=4;
       h+=`<div class="sb" style="grid-template-columns:repeat(${cols},minmax(.55em,auto));grid-template-rows:${tpl}">${inner}</div>`}
     return h+'</div>'}).join('')}
 function labelRows(){document.querySelectorAll('#score .sys').forEach(sy=>{sy.querySelectorAll('.lab.auto,.brk').forEach(x=>x.remove());const lab=sy.querySelector('.lab');if(!lab)return;
+  /* a measure wider than the screen (with the S/A/T/B labels beside it) would wrap away from its labels: shrink this whole system just enough to fit */
+  sy.style.zoom='';const avail=sy.clientWidth;let wide=0;for(const b of sy.children)if(b!==lab&&b.classList.contains('sb'))wide=Math.max(wide,b.scrollWidth,b.offsetWidth);
+  const need=lab.offsetWidth+wide+6;if(avail&&need>avail)sy.style.zoom=String(Math.max(.6,Math.floor(avail/need*100)/100));
   let prev=null;for(const b of [...sy.children]){if(b.classList.contains('lab'))continue;const top=b.offsetTop;if(prev!==null&&top>prev+5){const c=lab.cloneNode(true);c.classList.add('auto');const k=document.createElement('i');k.className='brk';sy.insertBefore(k,b);sy.insertBefore(c,b)}prev=b.offsetTop}})}
-let _lr=0;addEventListener('resize',()=>{clearTimeout(_lr);_lr=setTimeout(labelRows,150)});
+let _lr=0;addEventListener('resize',()=>{clearTimeout(_lr);_lr=setTimeout(labelRows,150)});if(document.fonts)document.fonts.ready.then(labelRows);
 function render(){
   const song=S.songs[cur];document.body.classList.toggle('empty',!song);$('#hero').hidden=!!song;if(!song){$('#score').innerHTML='';$('#songT').textContent='';$('#warns').innerHTML='';return}
   $('#songT').textContent=song.title;
