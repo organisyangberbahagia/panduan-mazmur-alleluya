@@ -1,0 +1,31 @@
+== Mazmur Tanggapan · Refren 010
+do = g, 2/4
+tempo = 72
+[refren]
+[C]5<_{Ki-} .= 5<={ra-} (5<_ 6<_){nya} | [Am]1_{Al-} 1_{lah} ._ 3_{me-} | [Dm]2_{nga-} 2_{sih-} [G](1_ 2_){an-} | [C]3{i} . |
+[Am]3{dan} 3_{mem-} 3_{ber-} | [G]2_{ka-} 5<_{ti} (3_ 2_){ki-} | [C]1{ta.} . ||
+[ayat 1]
+5<_{Ki-} 6<_{ra-} [C]1...{nya Allah mengasihani dan mem-ber-} [G]2_{ka-} 2_{ti} (1_ 2_){ki-} [C]3{ta} '
+3_{ki-} 2_{ra-} [Am]1...{nya Ia menyinari kita dengan} 1{wa-} 7<{jah-} [F]6<{Nya.} |
+5<_{Ki-} 6<_{ra-} [C]1...{nya jalan-Mu di-ke-} [G]2_{nal} 2_{di} (1_ 2_){bu-} [C]3{mi,} '
+[Am]3...{dan keselamatan-Mu di antara se-} [G]2_{ga-} 5<_{la} (3_ 2_){ba-} [C]1{ngsa!} ||
+[ayat 2]
+5<_{Ki-} 6<_{ra-} [C]1...{nya suku-suku bangsa ber-} [G]2_{su-} 2_{ka-} (1_ 2_){ci-} [C]3{ta} '
+3_{dan} 2_{ber-} [Am]1...{so-rak-} (1_ 7<_){so-} [F]6<{rai;} |
+5<_{se-} 6<_{bab} [C]1...{Engkau memerintah bangsa-bangsa} [G]2_{de-} 2_{ngan} (1_ 2_){a-} [C]3{dil,} '
+[Am]3...{dan menuntun suku-suku bangsa di} [G]2_{a-} 5<_{tas} (3_ 2_){bu-} [C]1{mi.} ||
+[ayat 3]
+5<_{Ki-} 6<_{ra-} [C]1...{nya bangsa-bangsa bersyukur kepada-} [G]2_{Mu} 2_{ya} (1_ 2_){Al-} [C]3{lah,} '
+3_{ki-} 2_{ra-} [Am]1...{nya bangsa-bangsa semuanya bersyukur ke-} 1{pa-} 7<{da-} [F]6<{Mu,} |
+5<_{Al-} 6<_{lah} [C]1...{mem-ber-} [G]2_{ka-} 2_{ti} (1_ 2_){ki-} [C]3{ta;} '
+[Am]3...{kiranya segala ujung bumi takwa} [G]2_{ke-} 5<_{pa-} (3_ 2_){da-} [C]1{Nya!} ||
+
+== Alleluya 960
+do = f, 4/4
+tempo = 76
+[refren]
+6<_{Al-} [Dm](1_ 2_){le-} | [C]3{lu-} 3{ya,} [Am]._ 2_{al-} (3_ 5_){le-} | [C](5= 6= 5_){lu-} 5{ya,} [Am]._ 3_{al-} [Dm](2_ 1_){le-} | [F](2_ 1_){lu-} [C]1{ya.} ._ ||
+[ayat]
+[C]3...{Pada zaman dahulu Allah berulang kali dan dalam berbagai cara} '
+3...{berbicara kepada nenek moyang kita} ' 3...{dengan perantaraan pa-ra} (1_ 2_){na-} [Am]3{bi;} |
+[F]1...{pada zaman akhir ini Allah berbicara kepada kita} ' 1...{dengan perantara-} [Dm](6<_ 1_){an} 1_{a-} [F](2_ 1_){nak-} [C]1{Nya.} ||

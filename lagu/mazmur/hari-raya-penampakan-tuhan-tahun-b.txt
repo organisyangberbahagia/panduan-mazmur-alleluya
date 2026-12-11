@@ -1,0 +1,35 @@
+== Mazmur Tanggapan · Refren 011
+do = c, 3/4
+tempo = 80
+[refren]
+[C]3{Ki-} . [F]4{ra-} | [C]5{nya} . 5{se-} | [F]6{ga-} . 1>{la} | [G]5{bang-} . . | [C]5{sa} . 5_{me-} 5_{nyem-} | [F]6{bah} . 6{Eng-} |
+[G]5{kau} 6{ya} 7{Tu-} | [C]1>{han.} . . ||
+[ayat 1]
+1_{Ya} 3_{Al-} [C]5...{lah berikanlah hukum-Mu ke-} 1>_{pa-} 7_{da} [F]6{Ra-} [G]5{ja} '
+[F]6...{dan keadilan-Mu kepada} 4_{pu-} 3_{tra} [G]2{ra-} [C]3{ja!} |
+1_{Ki-} 3_{ra-} [C]5...{nya ia mengadili umat-Mu dengan} 1>_{ke-} 7_{a-} [F]6{dil-} [C]5{an} '
+[F]6...{dan menghakimi orang-orang-Mu yang tertindas} 4_{de-} 3_{ngan} [G]2{hu-} [C]1{kum.} ||
+[ayat 2]
+1_{Ki-} 3_{ra-} [C]5...{nya keadilan berkembang} 1>_{pa-} 1>_{da} 7_{za-} [F]6_{man-} [C]5{nya} '
+[F]6...{dan damai sejahtera berlimpah, sampai tidak ada} 4_{la-} 3_{gi} [G]2{bu-} [C]3{lan!} |
+1_{Ki-} 3_{ra-} [C]5...{nya ia memerintah dari laut} 1>_{sam-} 1>_{pai} 7_{ke} [F]6_{la-} [G]5{ut,} '
+[F]6...{dari Sungai Efrat sampai ke} 4_{u-} 3_{jung} [G]2{bu-} [C]1{mi!} ||
+[ayat 3]
+1_{Ki-} 3_{ra-} [C]5...{nya raja-raja dari Tarsis dan pulau-pulau membawa persembahan-} 1>_{per-} 7_{sem-} [F]6{bah-} [G]5{an;} '
+[F]6...{kiranya raja-raja dari Syeba dan Seba menyampai-} 4_{kan} 3_{u-} [G]2_{pe-} [C]3{ti.} |
+1_{Ki-} 3_{ra-} [C]5...{nya semua raja sujud menyembah} 1>_{ke-} 7_{pa-} [F]6{da-} [G]5{nya,} '
+[F]6...{dan segala bangsa men-ja-} 4_{di} 3_{ham-} [G]2{ba-} [C]1{Nya!} ||
+[ayat 4]
+1_{Se-} 3_{bab} [C]5...{ia akan melepaskan orang miskin} ' 5...{yang berteriak} 1>_{min-} 7_{ta} [F]6{to-} [G]5{long,} '
+[F]6...{ia akan membebaskan orang tertindas,} ' 6...{dan orang yang tidak pu-} 4_{nya} 3_{pe-} [G]2{no-} [C]3{long;} |
+1_{i-} 3_{a} [C]5...{akan sayang kepada orang lemah dan} 1>_{o-} 7_{rang} [F]6{mis-} [G]5{kin,} '
+[F]6...{ia akan menyelamatkan nyawa} 4_{o-} 3_{rang} [G]2{pa-} [C]1{pa.} ||
+
+== Alleluya 951
+do = f, 2/2
+tempo = 84
+[refren]
+1{Al-} [Am]3{le-} 4{lu-} | [C]5{ya,} . [Dm]4{al-} 5{le-} | [F]6{lu-} . [G]5{ya,} . | [Am]3{al-} 4{le-} [G](3 2){lu-} | [C]1{ya.} ||
+[ayat]
+[C]5...{Kami telah melihat bintang Tuhan di u-} 4_{fuk} (3_ 2_){ti-} [Am]3{mur,} |
+[Am]3...{dan kami datang untuk menyembah} (4_ 3_){Di-} [G]2{a.} ||

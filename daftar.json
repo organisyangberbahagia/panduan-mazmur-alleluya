@@ -13,7 +13,9 @@
  {"id":"2026-12-25-fajar","date":"25 Desember 2026","label":"Hari Raya Natal, Fajar","file":"lagu/mazmur/hari-raya-natal-fajar-tahun-b.txt","v":1,"titles":["Mazmur Tanggapan · Refren 007","Alleluya 953"]},
  {"id":"2026-12-25-siang","date":"25 Desember 2026","label":"Hari Raya Natal, Siang","file":"lagu/mazmur/hari-raya-natal-siang-tahun-b.txt","v":1,"titles":["Mazmur Tanggapan · Refren 008","Alleluya 951"]},
  {"id":"2026-12-26","date":"26 Desember 2026","label":"Pesta St. Stefanus, Martir"},
- {"id":"2026-12-27","date":"27 Desember 2026","label":"Pesta Keluarga Kudus: Yesus, Maria, Yusuf","file":"lagu/mazmur/pesta-keluarga-kudus-yesus-maria-yusuf-tahun-b.txt","v":1,"titles":["Mazmur Tanggapan · Refren 077","Alleluya 951"]}
+ {"id":"2026-12-27","date":"27 Desember 2026","label":"Pesta Keluarga Kudus: Yesus, Maria, Yusuf","file":"lagu/mazmur/pesta-keluarga-kudus-yesus-maria-yusuf-tahun-b.txt","v":1,"titles":["Mazmur Tanggapan · Refren 077","Alleluya 951"]},
+ {"id":"2027-01-01","date":"1 Januari 2027","label":"Hari Raya Santa Maria Bunda Allah","file":"lagu/mazmur/hari-raya-santa-maria-bunda-allah-tahun-b.txt","v":1,"titles":["Mazmur Tanggapan · Refren 010","Alleluya 960"]},
+ {"id":"2027-01-03","date":"3 Januari 2027","label":"Hari Raya Penampakan Tuhan","file":"lagu/mazmur/hari-raya-penampakan-tuhan-tahun-b.txt","v":1,"titles":["Mazmur Tanggapan · Refren 011","Alleluya 951"]}
 ],
 "lagu-lepas": [
  {"id":"bapa-kami-konvennas","title":"Bapa Kami (Konvennas)","cat":"Bapa Kami","sub":"Ajakan imam + koor 4 suara (S·A·T·B)","credit":"Lagu: Nanto Hastono · Syair: TPE · Aransemen: A. Henri Yulianto (<a href=\"https://henriyulianto.wordpress.com\">henriyulianto.wordpress.com</a>)","file":"lagu/lagu-lepas/bapa-kami-konvennas.txt","v":1},
