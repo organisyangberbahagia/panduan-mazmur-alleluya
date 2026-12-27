@@ -1,0 +1,30 @@
+== Mazmur Tanggapan · Refren 093
+do = f, 2/4
+tempo = 72
+[refren]
+[Am]1_{Pa-} 1_{da} 6<_{ha-} 5<_{ri} | [C]1{i-} 1{ni,} | [Am]. 1_{ka-} 2_{lau} | [Em]3_{ka-} 3_{mu} 3_{men-} 3_{de-} | [Am]5_{ngar} 3_{su-} 2_{a-} 1_{ra} | [Dm]2{Tu-} 2{han} |
+[G]. 2_{ja-} 3_{ngan-} | [Dm]2{lah} 1_{ber-} 1_{te-} | [F]6<{gar} [G](1_ 2_){ha-} | [C]1{ti.} . ||
+[ayat 1]
+1_{Ma-} 2_{ri-} [C]3...{lah kita bernyanyi-nyanyi ba-} 2_{gi} 3_{Tu-} [Am]1{han} '
+[Em]3...{bersorak-sorai bagi Gunung Batu kesela-} 5_{mat-} 3_{an} [G]2{ki-} 2{ta.} |
+[Dm]2...{Biarlah kita menghadap wajah-Nya dengan la-} 1_{gu} 2_{syu-} [C]3{kur,} '
+[Dm]2...{bersorak-sorailah bagi-Nya dengan nya-} [F]1_{nyi-} 6<_{an} [G](1_ 2_){maz-} [C]1{mur.} ||
+[ayat 2]
+1_{Ma-} 2_{suk-} [C]3...{lah, mari kita sujud} 2_{me-} 3_{nyem-} [Am]1{bah,} '
+[Em]3...{berlutut di hadapan Tuhan yang menja-} 5_{di-} 3_{kan} [G]2{ki-} 2{ta.} |
+[Dm]2...{Sebab Dialah Al-} 1_{lah} 2_{ki-} [C]3{ta;} '
+[Dm]2...{kita ini umat gembalaan-Nya serta kawan-} [F]1_{an} 6<_{dom-} [G](1_ 2_){ba-} [C]1{Nya.} ||
+[ayat 3]
+1_{Ja-} 2_{ngan-} [C]3...{lah bertegar hati seperti di} 2_{Me-} 3_{ri-} [Am]1{ba,} '
+[Em]3...{seperti waktu berada di Masa di} 5_{pa-} 3_{dang} [G]2{gu-} 2{run,} |
+[Dm]2...{ketika nenek moyangmu mencobai dan mengu-} 1_{ji} 2_{A-} [C]3{ku,} '
+[Dm]2...{padahal mereka melihat per-} [F]1_{bu-} 6<_{at-} [G](1_ 2_){an-} [C]1{Ku.} ||
+
+== Alleluya 961
+do = f, 2/4
+tempo = 80
+[refren]
+[C]3{Al-} ._ 2_{le-} | [C](3_ 2_){lu-} 1{ya,} | [Dm]4{al-} ._ 5_{le-} | [F](4_ 3_){lu-} [G]2{ya,} | [C]3{al-} ._ [F]4_{le-} | [G]2{lu-} [C]1{ya.} ||
+[ayat]
+3_{Bang-} 4_{sa} [C]5...{yang diam dalam kegelapan,} ' 5...{telah melihat te-} 4_{rang} 2_{yang} 3_{be-} [G]2{sar,} |
+1{dan} [Dm]2...{bagi mereka yang diam di negeri yang dinaungi maut,} ' 2...{telah} [G]3_{ter-} 1_{bit} 2_{te-} [C]1{rang.} ||

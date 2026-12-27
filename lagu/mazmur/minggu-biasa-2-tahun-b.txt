@@ -1,0 +1,33 @@
+== Mazmur Tanggapan · Refren 091
+do = f, 4/4
+tempo = 72
+[refren]
+[G]5<_{A-} 6<_{ku} | [C]1{da-} . [Am]1{tang,} (2_ 3_){ya} | [G]2{Tu-} . [C]1{han,} . | [G]2_{un-} 3_{tuk} ._ 5_{me-} [Am]3_{la-} 2_{ku-} 1{kan} |
+[Dm]2_{ke-} 3_{hen-} [G](5<_ 6<_){dak-} !fermata [C]1{Mu.} ||
+[ayat 1]
+5<_{A-} 6<_{ku} [C]1...{sangat menanti-nantikan} (2_ 3_){Tu-} [G]2{han;} [C]1 '
+2_{la-} 3_{lu} [Em]5...{Ia menjengukku dan mendengar teriakku minta} (6_ 5_){to-} [Am]3{long.} |
+3_{I-} 2_{a} [C]3...{memberikan nyanyian baru dalam} 2_{mu-} 1_{lut-} [F]6<{ku} '
+5<_{un-} 6<_{tuk} [Am]1...{memuji Allah} (2_ 3_){ki-} [G]2{ta.} [C]1 ||
+[ayat 2]
+5<_{Kur-} 6<_{ban} [C]1...{dan persembahan tidak Kau i-} (2_ 3_){ngin-} [G]2{kan,} [C]1 '
+2_{te-} 3_{ta-} [Em]5...{pi Engkau telah membuka te-} 6_{li-} 5_{nga-} [Am]3{ku;} |
+3_{kur-} 2_{ban} [C]3...{bakar dan kurban silih tidak Engkau} (2_ 1_){tun-} [F]6<{tut;} '
+5<_{la-} 6<_{lu} [Am]1...{aku berkata, “Lihatlah Tuhan, aku} (2_ 3_){da-} [G]2{tang!} [C]1 ||
+[ayat 3]
+5<_{Da-} 6<_{lam} [C]1...{gulungan kitab ada tertulis tentang} (2_ 3_){a-} [G]2{ku:} [C]1 '
+3_{A-} 3_{ku} 2_{se-} [C]3...{nang melakukan kehendak-Mu, ya} 2_{Al-} 1_{lah-} [F]6<{ku;} |
+5<_{Tau-} 6<_{rat-} [Am]1...{Mu ada di dalam} 2_{da-} 3_{da-} [G]2{ku.”} [C]1 ||
+[ayat 4]
+5<_{A-} 6<_{ku} [C]1...{mengabarkan keadilan di tengah jemaat} 2_{yang} 3_{be-} [G]2{sar,} [C]1 '
+3_{bi-} 2_{bir-} [C]3...{ku tidak kutahan ter-} (2_ 1_){ka-} [F]6<{tup;} |
+5<_{Eng-} 6<_{kau} [Am]1...{tahu itu, ya} (2_ 3_){Tu-} [G]2{han.} [C]1 ||
+
+== Alleluya 960
+do = f, 4/4
+tempo = 76
+[refren]
+6<_{Al-} [Dm](1_ 2_){le-} | [C]3{lu-} 3{ya,} [Am]._ 2_{al-} (3_ 5_){le-} | [C](5= 6= 5_){lu-} 5{ya,} [Am]._ 3_{al-} [Dm](2_ 1_){le-} | [F](2_ 1_){lu-} [C]1{ya.} ._ ||
+[ayat]
+[C]3...{Kami telah menemukan Mesias, yang artinya} (1_ 2_){Kris-} [Am]3{tus.} |
+[F]1...{Kasih karunia dan kebenaran datang oleh} [Dm]6<_{Ye-} 1_{sus} [F](2_ 1_){Kris-} [C]1{tus.} ||

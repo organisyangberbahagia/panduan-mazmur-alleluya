@@ -1,0 +1,30 @@
+== Mazmur Tanggapan · Refren 078
+do = bes, 4/4
+tempo = 72
+[refren]
+[C]1>_{Ka-} 7_{mu} 6_{a-} 5_{kan} ._ 5_{me-} 6_{nim-} 6_{ba} | [G]5{a-} 5{ir} ._ 5_{de-} 6_{ngan} 7_{ke-} | [C]1>_{gi-} 6_{rang-} 5{an} [Am]3_{da-} 5_{ri} 6_{ma-} 1>_{ta} |
+[G]7_{a-} 7_{ir} 7_{ke-} 7_{se-} (2>_ 1>_){la-} (1>_ 7_){mat-} | [C]1>{an.} . . 0 ||
+[ayat 1]
+1>_{Sung-} 7_{guh,} 6{Al-} [C]5...{lah itu keselamatanku,} ' 5...{aku percaya dengan tidak ge-} 6{me-} [Em]5{tar;} '
+[G]5...{sebab Tuhan Allah itu kekuat-} 6_{an} 7_{dan} 1>_{maz-} 6_{mur-} [C]5{ku,} |
+3_{I-} 5_{a} [F]6...{telah menjadi kesela-} 7_{mat-} 1>_{an-} [G]7{ku.} '
+1>_{Ma-} [Em]7...{ka kamu akan menimba air dengan kegirangan,} ' [G]7...{dari mata air ke-} 2>_{se-} 1>_{la-} 7{mat-} [C]1>{an.} ||
+[ayat 2]
+1>_{“Ber-} 7_{syu-} 6{kur-} [C]5...{lah kepada} 6{Tu-} [Em]5{han,} '
+[G]5_{pang-} 6_{gil-} 7_{lah} 1>_{na-} 6_{ma-} [C]5{Nya,} |
+3_{be-} 5_{ri-} [F]6...{tahukanlah karya-Nya di antara bang-} 7_{sa-} 1>_{bang-} [G]7{sa,} '
+1>{ma-} [Em]7...{syhurkanlah bahwa nama-Nya} [G]2>_{ting-} 1>_{gi} 7{lu-} [C]1>{hur!} ||
+[ayat 3]
+1>_{Ber-} 7_{maz-} 6{mur-} [C]5...{lah bagi Tuhan, sebab mulialah kar-} 6{ya-} [Em]5{Nya;} '
+[G]5...{baiklah hal ini diketahui di} 6_{se-} 7_{lu-} 1>_{ruh} 6_{bu-} [C]5{mi!} |
+3_{Ber-} 5_{se-} [F]6...{rulah dan bersorak-sorailah, hai pendu-} 7_{duk} 1>_{Si-} [G]7{on,} '
+1>{se-} [Em]7...{bab Yang Mahakudus, Allah Israel,} ' [G]7...{agung di te-} 2>_{ngah-} 1>_{te-} 7{ngah-} [C]1>{mu!”} ||
+
+== Alleluya 961
+do = f, 2/4
+tempo = 80
+[refren]
+[C]3{Al-} ._ 2_{le-} | [C](3_ 2_){lu-} 1{ya,} | [Dm]4{al-} ._ 5_{le-} | [F](4_ 3_){lu-} [G]2{ya,} | [C]3{al-} ._ [F]4_{le-} | [G]2{lu-} [C]1{ya.} ||
+[ayat]
+3_{Yo-} 4_{ha-} [C]5...{nes melihat Yesus datang kepadanya dan i-} 4_{a} 2_{ber-} 3_{ka-} [G]2{ta,} |
+1_{“Li-} 1_{hat-} [Dm]2...{lah Anak Domba Allah yang menghapus dosa} [G](3_ 1_){du-} 2_{ni-} [C]1{a.”} ||

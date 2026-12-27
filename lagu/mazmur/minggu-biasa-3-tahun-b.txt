@@ -1,0 +1,30 @@
+== Mazmur Tanggapan · Refren 092
+do = f, 2/4
+tempo = 72
+[refren]
+5<_{Be-} 1_{ri-} 2_{ta-} | [C]3_{hu-} 3_{kan-} 3{lah} | [G]2_{ja-} 2_{lan-} 3_{ja-} 4_{lan-} | [C]5_{Mu} 5_{ke-} 4_{pa-} 3_{da-} |
+[G]2{ku,} 5<{ya} | [C](3_ 2_){Tu-} 1{han.} | [(G)]. ||
+[ayat 1]
+5<_{Be-} 1_{ri-} 2_{ta-} [C]3...{hukanlah jalan-jalan-Mu kepadaku, ya} 4_{Tu-} [G]5{han,} '
+3_{tun-} [Dm]2...{jukkanlah lorong-lorong-Mu ke-} [G]1_{pa-} 2_{da-} [C]3{ku} |
+5<_{ba-} 1_{wa-} 2_{lah} [C]3...{aku berjalan dalam kebenaran-Mu dan ajarlah} 4_{a-} [G]5{ku,} '
+[Dm]2...{sebab Engkaulah Allah yang menyelamat-} 5<_{kan} [G](3_ 2_){da-} [C]1{ku.} ||
+[ayat 2]
+5<_{I-} 1_{ngat-} 2_{lah} [C]3...{segala rahmat dan kasih setia-Mu, ya} 4_{Tu-} [G]5{han,} '
+3_{se-} [Dm]2...{bab semuanya itu sudah ada sejak pur-} [G]1_{ba-} 2_{ka-} [C]3{la.} |
+5<_{Pe-} 1_{lang-} 2_{gar-} [C]3...{an-pelanggaranku janganlah Kau} 4_{i-} [G]5{ngat,} '
+[Dm]2...{tetapi ingatlah kepadaku sesuai dengan kasih} 5<_{se-} [G]3_{ti-} 2_{a-} [C]1{Mu.} ||
+[ayat 3]
+5<_{Tu-} 1_{han} 2_{i-} [C]3...{tu baik dan} 4_{be-} [G]5{nar,} '
+3_{se-} [Dm]2...{bab itu Ia menunjukkan jalan kepada orang} [G]1_{yang} 2_{se-} [C]3{sat.} |
+5<_{I-} 1_{a} 2_{mem-} [C]3...{bimbing orang-orang yang rendah hati menurut} 4_{hu-} [G]5{kum,} '
+[Dm]2...{dan mengajarkan jalan-Nya kepada orang-orang yang ber-} 5<_{sa-} [G](3_ 2_){ha-} [C]1{ja.} ||
+
+== Alleluya 963
+do = g, 4/4
+tempo = 80
+[refren]
+5<_{Al-} | [C]1_{le-} 1_{lu-} 1{ya,} [G]2_ 3_ [F]._ 4_{al-} | [Dm]2_{le-} 2_{lu-} 2{ya.} . ._ 2_{Al-} | [G]4_{le-} 4_{lu-} 4{ya,} 3_ 2_ ._ 3_{al-} | [C]1_{le-} 1_{lu-} 1{ya.} . ._ ||
+[ayat]
+!"Sesudah ayat, Alleluya dilagukan dua kali" 5<_{Ke-} 6<_{ra-} [C]1...{jaan Allah sudah} (6<_ 1_){de-} [Dm]2{kat;} '
+2_{ber-} [G]4...{tobatlah dan percayalah kepa-} 3_{da} [C]1{In-} 1{jil.} ||
